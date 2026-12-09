@@ -1,0 +1,1226 @@
+patient_id,admission_date,age,gender,region,diagnosis,bmi,systolic_bp,smoker,length_of_stay,treatment_cost,readmitted_30d
+P00054,2023-12-08,60,Female,Rural,Heart Disease,27.8,139,No,9,110176.67,No
+P00378,2024-06-29,33,Male,Semi-Urban,Dengue,24.2,108,No,2,12619.39,No
+P00913,2023-10-03,,Male,Urban,Hypertension,29.1,143,No,2,12930.11,Yes
+P00727,2024-06-11,71,Female,Semi-Urban,Hypertension,24.0,124,No,6,27655.47,No
+P01151,2023-09-28,69,Female,Rural,HYPERTENSION,26.5,150,No,3,16195.62,No
+P00011,2024-01-20,53,Female,Rural,RESPIRATORY INFECTION,28.9,102,No,4,21766.47,Yes
+P00587,2024-05-18,69,Male,Urban,Hypertension,34.6,139,Yes,4,21020.39,Yes
+P01166,2023-03-18,62,Male,Urban,Hypertension,26.7,138,Yes,7,30438.03,No
+P00047,2023-11-22,48,Male,Urban,Dengue,25.9,115,No,4,30978.31,No
+P00029,2024-02-03,74,Female,Semi-Urban,Hypertension,28.7,166,No,4,16297.65,No
+P00387,2023-02-19,,Female,Urban,Respiratory Infection,28.5,98,No,2,13056.34,No
+P00488,2024-01-23,1,Female,Urban,Gastroenteritis,19.2,89,No,2,8917.43,No
+P00255,2024-04-27,59,Male,Semi-Urban,Type 2 Diabetes,27.3,121,No,8,32738.84,No
+P00834,2023-04-15,83,Female,Urban,Heart Disease,29.8,,No,7,112218.91,Yes
+P00462,2023-04-13,72,Female,Urban,,23.0,138,No,6,24731.04,No
+P00679,2024-01-18,47,Male,Rural,Type 2 Diabetes,21.7,101,No,5,29043.0,No
+P00232,2024-09-18,55,Male,Semi-Urban,Kidney Disease,26.5,118,No,8,76483.79,No
+P00273,2023-04-21,1,Female,Urban,Gastroenteritis,15.9,93,No,1,5960.36,No
+P00739,2024-06-23,7,F,,Gastroenteritis,29.9,84,No,3,10567.9,No
+P00164,2023-10-25,38,Female,Semi-Urban,Gastroenteritis,34.5,122,No,3,14912.72,No
+P01017,2023-10-08,72,Female,  urban ,Hypertension,17.9,160,No,5,20406.62,No
+P00861,2024-12-08,66,Male,Semi-Urban,Heart Disease,24.1,142,No,5,103560.57,No
+P01019,2023-01-31,54,Female,Urban,Dengue,24.4,121,No,7,30053.48,No
+P00995,2024-01-23,22,Female,Urban,Respiratory Infection,22.4,94,No,2,10900.0,No
+P01122,2023-03-03,61,Female,Urban,Kidney Disease,19.7,104,unknown,8,96068.64,Yes
+P00106,2024-07-29,56,Female,Urban,Kidney Disease,19.1,102,No,8,87479.94,Yes
+P00938,2023-04-19,65,Female,Semi-Urban,Hypertension,0,135,No,7,27118.41,Yes
+P00399,2023-07-25,51,Female,Semi-Urban,Hypertension,30.9,140,No,5,31602.43,No
+P01195,2024-01-20,49,Male,Semi-Urban,Type 2 Diabetes,27.4,116,No,4,26175.17,No
+P00740,2024-10-18,21,Male,Semi-Urban,Fracture / Injury,20.2,100,No,2,28706.6,No
+P00133,2023-03-08,53,female,Urban,Heart Disease,23.9,144,No,10,127426.26,No
+P00376,11/03/2023,56,Female,Urban,HYPERTENSION,20.2,142,No,6,28615.86,No
+P00303,2023-01-08,45,Male,Urban,Heart Disease,19.4,99,No,8,85575.92,No
+P00871,2023-11-30,49,Female,Rural,Hypertension,26.8,134,No,5,25453.95,No
+P00897,2024-01-08,45,Female,Semi-Urban,Gastroenteritis,22.2,99,No,1,6439.49,No
+P01172,2024-04-06,33,Male,Urban,Gastroenteritis,25.4,106,Yes,3,9077.94,No
+P00947,12/12/2024,52,Female,Urban,Type 2 Diabetes,29.6,126,unknown,6,28836.28,Yes
+P00589,03/09/2024,21,Male,Semi-Urban,Dengue,26.0,104,No,3,20940.62,No
+P00070,2023-12-10,52,Male,Urban,Fracture / Injury,26.8,,No,5,56506.56,No
+P00332,2023-09-29,10,Male,Urban,Gastroenteritis,18.0,80,unknown,2,9592.77,No
+P00854,2023-06-24,62,Female,Urban,Heart Disease,27.0,132,No,15,176378.39,Yes
+P00041,2023-05-01,55,Female,Rural,Hypertension,23.7,150,No,5,23513.39,No
+P00555,2024-12-20,51,Male,Urban,RESPIRATORY INFECTION,26.2,115,No,6,28624.94,Yes
+P00247,2024-07-07,38,Male,Urban,Hypertension,21.8,117,Yes,4,14299.05,No
+P00024,08/11/2024,35,Female,Semi-Urban,Heart Disease,22.2,,unknown,6,83755.48,No
+P00377,2024-06-22,42,Male,Semi-Urban,Kidney Disease,27.2,112,Yes,11,141734.24,No
+P01148,2024-07-15,33,Female,Semi-Urban,Dengue,20.2,93,No,2,10665.21,No
+P00356,2024-12-26,61,Female,Urban,Type 2 Diabetes,27.8,137,No,3,21035.4,Yes
+P00518,2023-02-18,20,Female,Urban,Respiratory Infection,21.8,105,No,4,17644.33,No
+P00259,2023-05-09,1,male,Urban,Dengue,22.2,100,No,4,20732.36,No
+P00180,2024-01-02,27,Male,  urban ,Respiratory Infection,26.9,103,No,7,35406.34,No
+P00795,2023-11-12,54,male,Semi-Urban,Hypertension,23.3,142,unknown,2,10938.11,No
+P01131,2023-10-25,25,Female,Urban,Respiratory Infection,23.4,90,No,2,10220.17,Yes
+P00274,2024-12-01,49,Male,Semi-Urban,Kidney Disease,21.1,115,Yes,6,74258.63,No
+P00436,2023-04-01,60,Male,Urban,Kidney Disease,23.2,133,Yes,5,57949.31,No
+P00069,2023-02-25,54,Male,Urban,Type 2 Diabetes,,128,Yes,9,39778.22,No
+P00557,2024-06-22,44,Female,Rural,Respiratory Infection,32.3,108,No,5,27601.46,No
+P00787,2023-01-24,45,Female,Urban,Respiratory Infection,22.5,101,No,3,14165.46,No
+P00031,2023-11-26,66,female,Urban,Hypertension,28.1,146,No,6,28466.98,No
+P00796,2023-08-04,51,Male,Urban,,26.7,136,No,7,24618.62,Yes
+P00190,09/08/2023,55,Female,Rural,Kidney Disease,27.1,115,No,2,35114.36,Yes
+P00661,2023-05-10,41,Female,Urban,Type 2 Diabetes,30.3,121,No,4,24839.53,No
+P00952,2023-08-11,1,Female,Urban,GASTROENTERITIS,21.4,99,No,3,9823.27,No
+P00386,2023-03-31,70,Female,Urban,Hypertension,27.0,175,No,2,10058.11,No
+P00703,03/05/2023,49,Male,Urban,TYPE 2 DIABETES,30.4,97,No,4,17040.19,Yes
+P00261,2024-08-03,35,Female,Semi-Urban,Dengue,25.6,107,No,3,23758.34,No
+P01046,2023-04-23,54,Female,Urban,Kidney Disease,19.0,114,No,9,125853.13,Yes
+P00006,2024-09-19,78,Male,Urban,Hypertension,23.7,152,Yes,6,26671.58,No
+P00627,2023-09-05,21,Male,Urban,Dengue,17.8,88,No,1,12738.74,No
+P00723,2024-09-09,30,Female,Urban,Dengue,23.5,102,No,3,14083.59,No
+P01180,2023-01-19,,Female,Urban,Type 2 Diabetes,0,136,No,5,20908.0,No
+P00092,2024-08-11,55,Female,Urban,Type 2 Diabetes,23.9,119,No,3,16586.03,Yes
+P00282,2023-12-22,53,Female,Rural,Hypertension,28.2,140,No,2,10295.87,No
+P01152,2024-01-05,39,Male,  urban ,Type 2 Diabetes,27.1,125,Yes,4,22604.49,No
+P00772,2024-12-22,51,Male,Urban,Hypertension,24.8,137,Yes,2,13017.32,No
+P01120,2023-12-27,22,Female,Urban,Fracture / Injury,18.3,98,No,5,53827.56,No
+P00265,2024-12-24,61,Male,Rural,Hypertension,27.8,142,No,7,37936.15,No
+P00319,2024-11-17,4,Male,Urban,Respiratory Infection,26.4,101,No,1,7699.29,No
+P01161,2024-03-02,25,Male,Urban,Respiratory Infection,,99,No,5,25333.52,No
+P00624,2023-11-01,27,Female,,Respiratory Infection,29.9,112,No,3,20568.74,No
+P01149,18/05/2024,55,Female,Semi-Urban,Type 2 Diabetes,24.3,118,No,6,33136.73,No
+P00807,03/02/2024,57,Male,Urban,Hypertension,27.8,136,No,3,15804.02,No
+P00579,2024-10-15,28,Male,Rural,Fracture / Injury,22.8,100,No,3,32246.34,No
+P00798,2023-12-02,1,Female,Urban,Gastroenteritis,24.6,89,No,1,5019.94,No
+P00305,2024-02-01,2,Male,Semi-Urban,Respiratory Infection,20.1,108,No,5,15664.29,No
+P00678,2023-03-03,51,Female,Urban,Dengue,24.3,109,No,3,18030.78,No
+P00870,2023-01-30,1,Male,Urban,Respiratory Infection,20.6,82,No,2,9234.37,No
+P01108,2024-10-25,23,Female,Rural,Fracture / Injury,21.5,,No,4,42750.76,No
+P00875,2024-05-24,31,Male,Urban,Type 2 Diabetes,22.6,101,No,5,30515.02,No
+P00866,2024-05-25,33,Male,Urban,Fracture / Injury,26.0,99,No,3,39613.9,No
+P01194,2024-05-28,36,Female,Semi-Urban,Fracture / Injury,22.9,100,Yes,8,64885.58,No
+P00563,2023-12-27,73,Male,Semi-Urban,Type 2 Diabetes,,136,No,5,27845.08,No
+P00906,2024-06-02,45,male,Rural,Kidney Disease,24.5,117,Yes,9,82212.01,No
+P00564,2023-05-13,95,M,Urban,Respiratory Infection,23.1,135,No,2,15928.95,No
+P00080,2024-05-04,87,Male,Semi-Urban,Kidney Disease,30.2,133,No,14,106990.43,No
+P00137,2024-03-16,25,Female,Urban,Respiratory Infection,27.7,97,No,4,15087.65,No
+P00825,2024-03-31,47,Male,Urban,Respiratory Infection,26.8,102,No,8,29765.09,No
+P00669,2024-11-02,24,Female,Urban,Dengue,24.3,91,No,1,7934.8,No
+P00334,29/08/2024,57,Male,Semi-Urban,Hypertension,23.4,127,No,4,15248.74,No
+P00458,2024-04-08,70,Female,  semi-urban ,Hypertension,16.1,140,No,4,19665.13,No
+P00351,2024-01-25,42,Female,  semi-urban ,Gastroenteritis,18.1,108,No,1,7214.24,No
+P01069,2023-09-01,68,Male,Urban,KIDNEY DISEASE,21.1,116,Yes,10,101102.43,Yes
+P00235,2023-12-27,95,Male,Urban,Respiratory Infection,22.7,147,No,4,18749.37,No
+P00816,2024-09-03,33,F,Rural,Gastroenteritis,19.4,95,No,3,11604.61,No
+P00660,2023-07-30,44,Female,  urban ,Kidney Disease,21.2,110,No,12,108064.69,No
+P00067,2024-10-23,,male,Urban,Fracture / Injury,25.5,116,No,4,41726.96,No
+P00790,2023-01-09,44,Male,Rural,Kidney Disease,18.5,,No,7,68678.04,Yes
+P01010,2024-01-16,62,MALE,Urban,KIDNEY DISEASE,23.4,112,Yes,13,118414.46,No
+P00173,2024-07-18,71,Female,Rural,Hypertension,25.0,163,No,4,25333.31,Yes
+P01004,2024-10-09,46,Female,  semi-urban ,Type 2 Diabetes,25.6,108,No,3,20509.75,No
+P00388,2024-08-30,75,Male,Semi-Urban,Heart Disease,27.7,150,No,8,115236.35,No
+P00300,2023-01-16,75,Male,Urban,,28.4,143,Yes,10,114018.82,No
+P00726,2023-03-27,35,Female,Semi-Urban,Dengue,,111,No,3,16704.63,No
+P00443,2023-04-07,,Other,Urban,Heart Disease,31.1,158,No,4,55214.36,Yes
+P00551,unknown,21,Male,Urban,Dengue,,107,No,4,17311.73,No
+P00280,2023-03-02,22,Male,Urban,Gastroenteritis,21.5,95,No,1,5509.57,No
+P00885,2024-08-17,11,Female,Urban,Dengue,24.4,92,No,2,14836.31,No
+P00988,2023-08-20,12,Male,Semi-Urban,Gastroenteritis,22.9,92,No,1,6197.49,No
+P00880,2024-04-05,44,Male,Urban,Kidney Disease,29.4,131,No,10,92440.52,Yes
+P00562,01/02/2023,57,Female,Urban,Type 2 Diabetes,27.8,116,No,8,51553.65,No
+P01141,2024-10-06,18,Male,Urban,Dengue,23.5,102,No,7,32361.79,No
+P00141,2024-12-19,61,Female,Rural,Hypertension,18.5,140,No,2,17071.81,No
+P00809,13/10/2023,44,Female,Semi-Urban,HYPERTENSION,23.5,126,No,2,12316.29,No
+P01044,2023-09-30,55,Female,Semi-Urban,Gastroenteritis,23.7,126,No,4,17326.56,No
+P00820,31/12/2024,41,Female,Semi-Urban,Fracture / Injury,27.2,107,No,4,40903.48,No
+P00805,2024-06-23,56,Female,Urban,Heart Disease,14.4,113,No,6,81432.44,No
+P01185,2023-11-04,41,Male,Semi-Urban,Type 2 Diabetes,23.3,117,No,4,24795.59,No
+P00048,2024-10-14,21,female,Rural,,,81,No,2,17078.16,No
+P00231,2023-12-05,58,Female,Semi-Urban,Heart Disease,26.2,157,No,8,94619.48,No
+P01135,24/03/2024,40,Female,Rural,Kidney Disease,17.3,,No,9,128801.08,Yes
+P01098,2024-07-06,13,Male,Urban,Dengue,,90,No,2,15497.32,No
+P00522,2023-04-17,46,Male,Semi-Urban,Respiratory Infection,30.1,114,No,1,9402.33,No
+P00932,2024-05-26,23,Female,Urban,Respiratory Infection,24.4,96,No,5,26569.8,No
+P00689,2023-11-22,48,Male,Urban,Type 2 Diabetes,21.7,117,No,4,23125.54,No
+P00209,2023-07-12,19,M,Urban,Dengue,22.3,90,No,2,14699.16,No
+P00477,2024-09-11,16,Female,Semi-Urban,Dengue,21.9,86,No,2,13585.8,No
+P00507,2024-01-24,57,Female,Urban,Hypertension,25.4,121,No,7,26105.32,No
+P00981,31/02/2023,29,Male,Urban,Dengue,30.3,103,No,5,29917.8,No
+P01102,2023-12-10,34,Male,Urban,Fracture / Injury,23.0,101,Yes,1,22452.12,No
+P00628,2023-09-26,77,Male,Urban,Heart Disease,24.8,153,No,10,130885.77,No
+P00058,2023-04-23,51,Female,Urban,HEART DISEASE,28.0,133,No,5,93264.4,Yes
+P00364,2024-10-15,27,Male,Urban,Dengue,,112,No,2,14678.13,No
+P00635,2023-05-14,25,Female,Rural,Respiratory Infection,21.5,,No,4,17374.33,No
+P00530,04/11/2024,52,Female,Rural,Type 2 Diabetes,24.8,113,No,4,20875.14,Yes
+P00927,2024-01-31,51,Male,Urban,Hypertension,25.6,137,No,6,29587.13,No
+P00204,2024-05-26,64,M,Urban,Kidney Disease,28.2,124,No,7,89409.24,No
+P00246,03/03/2023,58,M,Urban,Heart Disease,18.9,111,No,8,107135.02,Yes
+P00002,2024-07-19,,Other,Urban,Dengue,17.7,100,No,8,34585.97,No
+P00940,2024-01-07,37,Female,Urban,Dengue,22.9,123,No,3,16769.85,No
+P01160,2023-09-06,1,Male,Semi-Urban,Gastroenteritis,18.4,85,No,2,7760.95,No
+P00473,12/11/2023,63,Female,  urban ,Hypertension,27.0,144,No,3,18192.84,No
+P00978,2024-02-23,57,Other,Rural,Respiratory Infection,25.3,,No,6,35033.14,No
+P00234,2024-07-08,,Female,Rural,Heart Disease,24.7,129,No,5,62480.44,No
+P00415,14/01/2023,8,Female,Urban,Respiratory Infection,23.4,80,No,2,16596.77,No
+P00584,2023-02-07,70,Male,Urban,Type 2 Diabetes,31.4,131,No,10,51028.83,No
+P00598,2024-07-23,54,Male,,Hypertension,18.5,135,unknown,5,21993.87,No
+P00320,2024-07-15,,female,Semi-Urban,Hypertension,31.3,134,No,6,29139.46,No
+P00659,22/02/2023,53,female,Urban,Kidney Disease,27.9,124,No,9,140486.47,No
+P00191,2024-05-14,61,Female,Semi-Urban,Respiratory Infection,36.8,129,No,3,17909.87,No
+P00644,2023-12-18,75,Other,Urban,Heart Disease,26.9,138,No,9,105021.73,No
+P00329,2023-04-14,69,M,Rural,Heart Disease,25.4,137,No,14,155501.07,No
+P01142,2023-09-05,33,Female,Rural,Type 2 Diabetes,28.0,111,No,5,25282.9,No
+P00267,2023-11-23,40,Female,Urban,Type 2 Diabetes,30.2,120,No,7,35340.15,No
+P00592,2024-10-21,44,Male,  urban ,Hypertension,31.5,152,No,5,19256.47,No
+P00254,2023-08-30,52,Female,Urban,Kidney Disease,28.4,118,No,9,100861.6,No
+P00365,2023-03-26,42,Male,Urban,Type 2 Diabetes,27.4,118,No,4,26426.11,No
+P00151,2024-09-17,73,Male,Urban,Type 2 Diabetes,23.4,118,No,6,28097.33,No
+P01165,2024-01-13,41,Female,Semi-Urban,Dengue,28.4,108,No,4,20293.97,No
+P00328,2023-01-28,53,Female,Urban,Kidney Disease,24.3,123,No,8,94224.56,Yes
+P01159,2023-10-08,55,Female,Urban,Hypertension,33.2,144,Yes,5,25751.61,No
+P00565,2024-10-11,11,Male,Semi-Urban,Respiratory Infection,16.2,95,No,4,21659.62,Yes
+P00751,2024-12-03,45,Female,Semi-Urban,Hypertension,,148,No,3,17259.08,No
+P01106,13/05/2023,65,Male,Urban,Kidney Disease,23.1,117,No,4,53927.49,No
+P00463,2024-07-01,24,Female,Urban,Type 2 Diabetes,18.6,105,No,4,24569.67,No
+P00281,2023-07-21,35,Female,Urban,Dengue,18.0,94,No,4,29495.75,No
+P00453,2023-12-31,1,Female,Urban,Respiratory Infection,24.5,90,No,3,14338.63,No
+P00594,2024-12-17,65,Other,Urban,Hypertension,29.0,152,No,6,36687.29,No
+P00676,2024-06-14,50,Female,Urban,Fracture / Injury,27.0,124,No,5,41026.81,No
+P00022,2023-09-29,52,Male,Urban,Respiratory Infection,24.7,111,No,2,11477.57,No
+P01179,2023-07-09,47,Other,Semi-Urban,HYPERTENSION,26.7,125,No,3,11684.92,No
+P00990,2024-07-29,12,Male,Rural,Gastroenteritis,20.1,89,unknown,1,6913.65,No
+P00172,2023-03-07,46,Female,Rural,,30.1,119,No,5,23987.48,No
+P00789,2024-02-03,14,Female,,Gastroenteritis,26.5,104,No,3,13579.52,No
+P00335,2023-12-03,49,Female,Semi-Urban,Fracture / Injury,,117,No,2,31145.32,No
+P01067,2024-11-07,47,Female,Urban,Kidney Disease,19.2,106,No,8,75578.44,No
+P00358,2024-10-13,58,Female,Rural,Type 2 Diabetes,26.5,128,Yes,7,32006.46,No
+P01036,2024-06-26,55,Male,Semi-Urban,Heart Disease,21.7,142,No,10,106877.44,No
+P01109,2024-11-18,30,Male,Urban,Dengue,22.5,86,No,4,23891.3,No
+P01092,2023-11-24,74,Female,Rural,TYPE 2 DIABETES,33.1,122,No,8,34930.51,Yes
+P00239,2023-08-14,80,Female,Semi-Urban,Heart Disease,24.5,132,No,12,141295.8,Yes
+P01015,2024-01-15,59,Female,Semi-Urban,Heart Disease,17.6,118,No,6,69997.98,No
+P00345,2024-10-23,26,Female,Rural,Dengue,22.8,119,No,4,21738.08,No
+P00309,2023-08-19,25,Male,Rural,Hypertension,26.5,136,No,2,13649.15,No
+P00055,2023-12-30,47,Male,,Kidney Disease,15.9,112,No,9,84947.01,No
+P00621,2023-11-13,1,Female,Rural,Respiratory Infection,26.0,102,No,4,24188.06,No
+P00648,2024-01-27,25,Male,Semi-Urban,Fracture / Injury,19.9,97,No,5,53884.59,No
+P00223,2024-05-29,59,Male,Urban,Hypertension,33.3,155,No,3,18397.53,Yes
+P00675,2024-03-30,58,Female,Urban,Gastroenteritis,24.4,125,No,4,16966.19,No
+P00213,2024-07-30,67,Female,Semi-Urban,Dengue,32.3,136,No,9,56059.94,No
+P00037,2024-09-19,78,Female,Rural,Heart Disease,24.9,,No,9,129190.89,No
+P00028,2024-08-24,68,Female,Urban,Hypertension,31.6,154,No,7,32764.84,No
+P00537,30/11/2023,50,Female,Urban,Heart Disease,28.4,145,No,9,115104.43,No
+P00214,2023-11-25,39,Male,Urban,Respiratory Infection,22.3,116,Yes,1,8551.43,No
+P00419,2023-08-05,67,Male,Urban,Type 2 Diabetes,29.9,132,No,5,29721.81,No
+P00663,2023-01-26,42,Male,Rural,Respiratory Infection,18.9,117,Yes,8,46184.12,No
+P00447,2023-08-18,34,Male,Urban,Dengue,,,No,4,19963.05,No
+P00888,2023-05-22,45,Female,Urban,Type 2 Diabetes,25.1,99,Yes,4,22501.6,No
+P00020,26/11/2023,40,Female,Urban,Fracture / Injury,21.0,100,unknown,2,40837.27,Yes
+P00652,2024-04-22,32,Female,Semi-Urban,KIDNEY DISEASE,19.6,109,No,5,52410.47,No
+P00480,2023-03-21,78,Male,Urban,Respiratory Infection,25.0,127,No,4,25121.81,No
+P00993,2023-05-24,38,Male,Urban,Fracture / Injury,28.7,82,No,2,30838.31,No
+P00228,2024-02-28,35,Female,Semi-Urban,Kidney Disease,22.8,95,No,8,94428.31,No
+P00840,2024-10-27,26,Female,Semi-Urban,Dengue,22.7,110,No,4,23817.49,No
+P00126,2024-02-18,79,Female,Urban,Type 2 Diabetes,27.2,141,No,7,35928.3,Yes
+P01065,2024-07-04,42,Male,Rural,Respiratory Infection,23.0,107,Yes,4,20516.84,No
+P00768,2023-12-17,48,female,  rural ,Kidney Disease,22.5,93,No,5,55756.21,Yes
+P00983,2024-02-04,36,Female,Rural,GASTROENTERITIS,23.7,94,No,3,10653.68,No
+P00090,2024-08-31,37,Other,Urban,Dengue,15.5,108,No,4,25031.17,No
+P01018,2023-12-28,2,Male,Urban,Respiratory Infection,26.9,85,No,4,19790.98,No
+P00429,2023-01-19,48,Male,Urban,Kidney Disease,24.3,105,unknown,6,58935.92,No
+P00155,2023-11-14,,F,Urban,Type 2 Diabetes,23.4,107,No,5,24679.9,No
+P00683,02/12/2024,21,female,  urban ,Dengue,21.3,110,No,3,18719.42,No
+P00340,2024-11-27,21,Male,Urban,Gastroenteritis,23.5,106,No,1,6878.31,No
+P00035,2024-10-11,34,Male,Rural,Dengue,21.6,112,No,4,22338.94,No
+P01051,2024-01-07,,Male,Semi-Urban,Fracture / Injury,25.9,112,No,5,57344.11,No
+P00569,2024-04-14,53,Female,Urban,Kidney Disease,20.3,112,No,7,86718.55,No
+P00750,2023-04-26,26,Female,Urban,Fracture / Injury,24.0,108,No,3,45686.06,No
+P00177,2024-06-08,15,Male,Urban,Respiratory Infection,24.0,113,No,3,14147.94,No
+P00777,2023-11-06,62,Female,Urban,Heart Disease,23.7,145,No,4,61456.87,No
+P00405,31/12/2023,29,Female,Urban,Dengue,28.6,105,No,4,26423.29,No
+P00428,2024-08-10,45,F,Rural,Dengue,22.2,126,No,1,9606.51,No
+P00605,2024-08-26,27,Female,Rural,Gastroenteritis,26.9,97,No,2,N/A,No
+P00157,2023-04-03,80,Female,Urban,Heart Disease,30.1,148,No,6,95820.26,No
+P01170,2024-11-01,55,Male,Semi-Urban,Gastroenteritis,22.5,122,No,4,11099.78,No
+P01020,2023-03-26,43,Male,Urban,Heart Disease,22.0,137,No,8,102983.61,No
+P00414,2023-04-07,48,Female,Urban,Type 2 Diabetes,26.6,120,No,4,18674.15,No
+P00872,2023-05-28,68,Male,Urban,Hypertension,22.6,147,Yes,3,18941.85,No
+P01042,2024-09-18,63,Female,Semi-Urban,Heart Disease,29.5,148,No,5,64194.65,No
+P00799,2023-08-19,30,Female,Urban,Hypertension,23.5,119,No,4,20188.48,No
+P01056,2024-12-28,43,Female,  semi-urban ,,20.9,122,No,2,7981.6,No
+P00398,2023-05-24,38,Female,Rural,Hypertension,34.0,140,No,2,13043.91,Yes
+P01055,2023-02-26,68,Male,  rural ,TYPE 2 DIABETES,26.2,122,Yes,8,36368.4,No
+P00445,2024-01-07,38,Male,Rural,Fracture / Injury,20.4,106,Yes,2,29869.72,No
+P00220,2024-10-21,9,Female,Rural,Dengue,29.3,97,No,2,15025.44,No
+P00931,2024-01-28,40,Female,Urban,Hypertension,22.9,135,No,3,16063.16,No
+P00542,2023-02-10,33,Female,Rural,Respiratory Infection,32.4,111,No,7,36001.86,No
+P00763,2024-11-24,54,Female,Rural,Type 2 Diabetes,29.1,130,No,5,21298.83,No
+P00317,17/06/2024,54,female,Semi-Urban,Type 2 Diabetes,26.3,120,No,6,26941.32,No
+P00646,2023-08-29,35,Female,Urban,Hypertension,34.5,129,No,5,22513.04,No
+P00112,2024-07-24,,Male,Semi-Urban,Hypertension,31.9,134,No,2,13784.13,Yes
+P00568,2023-07-02,35,Female,Semi-Urban,Dengue,18.7,102,No,2,14963.9,No
+P00052,2023-05-23,300,Female,Semi-Urban,HEART DISEASE,27.5,135,No,5,65458.84,No
+P01012,2024-08-07,44,Male,Urban,Respiratory Infection,28.4,133,No,1,8591.53,No
+P00391,29/06/2024,72,Female,Semi-Urban,Type 2 Diabetes,22.2,120,No,3,16047.27,Yes
+P00224,2023-05-28,57,MALE,Urban,Hypertension,27.3,148,No,3,16695.31,No
+P00949,23/11/2024,31,Female,Rural,Respiratory Infection,20.9,114,No,2,12397.31,No
+P01001,2024-08-13,36,Female,Semi-Urban,Dengue,27.4,111,No,2,10956.53,No
+P00042,2024-07-08,1,M,Semi-Urban,Respiratory Infection,25.6,96,No,1,10020.36,No
+P00511,2024-12-28,72,F,Rural,Type 2 Diabetes,21.4,117,No,6,29491.27,Yes
+P00213,2024-07-30,67,Female,Semi-Urban,Dengue,32.3,136,No,9,56059.94,No
+P00633,2023-11-14,27,Male,Urban,Fracture / Injury,25.3,106,No,2,36842.76,No
+P00450,2023-07-29,50,Male,Urban,Heart Disease,26.9,138,No,11,112351.08,Yes
+P01199,09/08/2024,46,Female,  semi-urban ,Dengue,23.2,116,unknown,3,20590.81,No
+P00312,2024-05-06,23,Female,Semi-Urban,Fracture / Injury,21.3,101,No,2,39446.34,No
+P00457,2023-04-19,58,MALE,Semi-Urban,Hypertension,19.9,144,Yes,4,24580.87,No
+P00964,2023-06-09,54,Male,Semi-Urban,Respiratory Infection,,,Yes,3,11852.35,Yes
+P00643,2024-09-16,17,Female,Urban,Respiratory Infection,23.7,97,No,6,24221.83,No
+P00767,2024-03-23,45,Male,Rural,Hypertension,24.6,137,unknown,5,27546.48,No
+P01064,2024-05-30,15,Female,Semi-Urban,Gastroenteritis,23.3,83,No,3,8228.32,No
+P00588,2023-03-14,35,Male,Semi-Urban,Gastroenteritis,22.9,97,No,3,12824.24,No
+P00127,2023-02-27,26,Female,Urban,Fracture / Injury,20.6,96,No,1,22763.08,No
+P00434,2023-04-06,54,Female,Rural,KIDNEY DISEASE,30.2,123,No,10,111979.03,Yes
+P00967,2024-03-15,3,Male,Semi-Urban,Fracture / Injury,22.0,88,No,3,37208.15,No
+P00148,2023-06-21,34,Female,Rural,Gastroenteritis,28.4,103,No,3,12768.01,No
+P00225,2024-06-11,85,Female,Urban,Heart Disease,23.2,146,No,7,67430.36,Yes
+P00701,2024-01-16,17,Female,Urban,Respiratory Infection,26.3,98,No,3,12545.16,No
+P00765,2023-09-21,42,Male,Urban,Gastroenteritis,31.5,107,Yes,2,7792.12,No
+P00205,01/12/2023,28,Female,Urban,Gastroenteritis,23.5,89,No,2,8723.92,No
+P00268,2023-09-11,64,Male,Urban,Respiratory Infection,,126,No,5,26017.9,Yes
+P00077,2023-08-30,95,Female,Urban,Heart Disease,28.0,156,Yes,12,138768.82,No
+P00814,2023-07-27,39,Male,Semi-Urban,Dengue,20.0,117,unknown,5,23873.28,No
+P00424,2024-02-29,48,Male,Urban,Fracture / Injury,21.2,113,No,5,39542.45,No
+P00060,2024-05-14,61,Female,Urban,Kidney Disease,26.9,124,No,10,107279.0,No
+P00865,2024-09-10,38,Female,Urban,Hypertension,24.1,134,No,3,19050.64,No
+P01145,31/08/2023,87,Male,Rural,Respiratory Infection,24.8,132,No,5,20534.58,Yes
+P01121,2023-01-11,8,F,Urban,,28.2,101,No,4,16082.17,No
+P00526,2023-08-15,20,Female,Urban,Dengue,23.0,99,unknown,5,19887.75,No
+P00288,2024-02-22,,Male,Semi-Urban,Fracture / Injury,29.5,112,Yes,4,N/A,No
+P00770,2023-10-03,64,Female,Urban,Heart Disease,26.1,140,No,8,73272.68,No
+P00582,2024-09-01,58,Female,Urban,Respiratory Infection,26.5,101,No,4,14687.11,No
+P00892,02/06/2024,61,Male,Rural,Gastroenteritis,21.6,120,No,2,7983.37,No
+P00655,2024-02-09,,Male,Urban,Kidney Disease,25.7,125,No,8,90020.85,No
+P00556,2024-01-04,27,Female,Urban,Gastroenteritis,23.3,102,No,2,9292.89,No
+P00393,2023-09-26,27,female,Semi-Urban,Respiratory Infection,22.4,99,No,1,8408.74,Yes
+P00793,2024-06-12,49,Female,Urban,Fracture / Injury,28.9,106,No,2,32219.72,No
+P00103,2024-08-11,60,Male,Urban,Hypertension,28.2,150,Yes,1,10979.91,No
+P00521,2023-09-19,20,Male,Semi-Urban,Respiratory Infection,24.0,108,Yes,3,16863.79,No
+P00550,2024-05-12,49,Female,Urban,Kidney Disease,21.3,,No,6,68317.96,No
+P00914,2024-12-17,24,Female,Urban,Dengue,27.9,93,No,1,8962.31,No
+P00899,2023-02-21,34,Female,Rural,Dengue,,113,No,3,18496.04,No
+P00863,2023-03-29,62,Male,  urban ,Respiratory Infection,33.2,123,No,3,17771.97,No
+P00122,2024-05-03,14,MALE,Semi-Urban,RESPIRATORY INFECTION,19.5,85,No,3,15093.5,No
+P00496,2023-10-29,77,Male,Urban,Respiratory Infection,23.2,140,Yes,5,22353.01,No
+P00696,2023-07-05,28 yrs,MALE,Rural,Gastroenteritis,15.7,108,Yes,5,16264.85,No
+P01093,2024-09-08,45 yrs,Male,Urban,Gastroenteritis,25.0,109,No,4,15974.97,No
+P00800,??,49,Other,Semi-Urban,Type 2 Diabetes,26.5,110,No,6,22813.16,Yes
+P00516,2023-03-18,,Male,Rural,Kidney Disease,28.7,120,No,3,32399.09,No
+P00015,2024-06-08,63,Male,,Fracture / Injury,24.7,124,No,5,49899.65,No
+P00534,2023-07-28,12,MALE,Urban,Fracture / Injury,21.5,88,No,1,26536.15,No
+P00321,2023-08-23,15,Female,Urban,Dengue,23.6,88,No,3,15397.47,No
+P00720,2024-03-14,32,Male,Semi-Urban,Dengue,19.0,101,No,3,16919.42,No
+P00248,2023-10-31,46,Male,  urban ,Type 2 Diabetes,24.9,105,No,-2,17936.32,No
+P00688,2024-03-09,61,Male,Urban,Type 2 Diabetes,31.0,134,Yes,4,16736.52,No
+P00343,2024-03-30,27,Male,Rural,Respiratory Infection,30.0,102,No,6,29374.68,No
+P00926,2024-11-22,43,Male,Urban,Type 2 Diabetes,26.1,125,No,2,14024.26,No
+P00791,2023-03-11,45,Male,Semi-Urban,Type 2 Diabetes,20.9,107,No,7,35835.19,No
+P00189,2023-06-24,32,Male,Urban,Gastroenteritis,20.5,93,Yes,3,12915.85,No
+P00073,2023-12-05,,Female,Urban,Type 2 Diabetes,19.8,110,No,6,34772.45,No
+P00105,05/08/2024,10,female,Urban,Respiratory Infection,23.1,107,No,2,11049.56,No
+P01049,2024-05-03,26,Female,Semi-Urban,Fracture / Injury,19.9,90,No,4,47172.98,No
+P01023,2024-09-26,29,Male,Semi-Urban,Gastroenteritis,14.0,89,No,2,8018.43,No
+P00835,2024-09-16,61,Male,Urban,Type 2 Diabetes,28.9,121,No,5,23974.79,No
+P00756,2023-11-17,1,Male,Urban,RESPIRATORY INFECTION,21.3,86,No,4,20919.39,No
+P00960,2023-10-29,56,Female,Urban,Hypertension,34.2,150,No,4,18119.78,No
+P00858,2023-02-11,59,Female,Urban,Respiratory Infection,25.7,,No,3,15504.86,No
+P00012,2024-12-14,47,M,Urban,Respiratory Infection,25.3,116,Yes,2,9568.3,No
+P01072,02/06/2023,50,Male,Urban,Type 2 Diabetes,23.8,111,No,4,32199.87,Yes
+P00974,2023-12-13,45,Male,Rural,Type 2 Diabetes,23.8,109,No,4,15856.91,No
+P01061,2024-07-17,44,Female,Urban,Dengue,20.5,121,No,1,7773.93,No
+P00410,2023-01-11,54,Male,Rural,Respiratory Infection,28.5,109,No,6,29164.41,No
+P01183,2024-05-19,60,Female,Rural,,30.7,123,No,8,89434.42,Yes
+P01054,2024-12-01,45,Male,Urban,Type 2 Diabetes,25.9,123,No,5,27585.28,No
+P00083,28/04/2023,41,MALE,Rural,Hypertension,26.4,127,Yes,7,28226.18,No
+P00169,2023-09-02,56,Female,Rural,Kidney Disease,27.4,115,No,8,89197.87,No
+P00322,2023-03-20,50,Female,Urban,Respiratory Infection,25.4,111,No,1,9188.62,No
+P00354,15/11/2023,60,Male,Urban,Kidney Disease,21.6,118,No,14,144261.75,Yes
+P00544,2023-05-08,39,Female,Urban,KIDNEY DISEASE,25.9,104,Yes,9,109143.08,No
+P00792,2023-11-29,21,Male,Urban,Respiratory Infection,21.6,91,Yes,6,22207.66,No
+P00503,2024-12-04,56,Female,Semi-Urban,Kidney Disease,26.7,124,No,10,87571.79,No
+P00287,2023-04-28,33,Male,Urban,Dengue,27.1,98,unknown,2,10128.16,No
+P00930,2024-02-27,53,Male,Rural,Kidney Disease,18.2,112,No,4,34340.16,No
+P00114,2023-12-02,84,Female,Urban,,27.7,176,No,6,28323.76,No
+P00040,2024-04-06,49,Male,Urban,Gastroenteritis,26.1,116,Yes,3,11427.41,No
+P00848,2023-02-07,33,Male,Urban,Respiratory Infection,22.5,109,Yes,3,18013.13,No
+P00806,2024-07-25,57,Male,Urban,Heart Disease,18.1,136,No,5,67843.62,No
+P00963,2024-09-06,33,Male,Urban,Kidney Disease,,104,Yes,4,55428.0,No
+P01146,2023-12-19,53,Male,Rural,Heart Disease,30.0,140,No,10,104054.9,Yes
+P00819,2024-05-01,80,Male,Rural,Hypertension,28.4,166,Yes,3,16645.37,No
+P01163,2024-09-11,20,Female,Rural,Gastroenteritis,22.0,98,No,2,9673.28,No
+P01115,2023-05-23,46,Other,Urban,Type 2 Diabetes,26.6,118,No,1,12937.1,No
+P00647,2023-12-03,12,Female,Urban,Type 2 Diabetes,22.5,102,No,3,14862.81,No
+P01118,2024-03-04,75,Female,Urban,Kidney Disease,32.9,127,No,6,57516.56,No
+P00985,2024-03-05,52,Male,Urban,Type 2 Diabetes,25.6,126,No,9,31122.25,No
+P01073,2024-07-07,68,Female,Semi-Urban,Respiratory Infection,21.2,122,No,5,20937.85,No
+P00529,2024-10-31,46,Female,Semi-Urban,Dengue,27.2,113,No,3,18012.17,No
+P01162,2023-12-31,50,M,Rural,Type 2 Diabetes,33.4,105,No,4,21430.78,No
+P00933,2023-07-08,30,Male,Rural,Hypertension,24.3,120,unknown,6,26261.98,No
+P00096,2023-07-30,34,Male,Urban,TYPE 2 DIABETES,23.6,115,No,2,16020.79,No
+P00501,2023-03-25,-1,Male,Urban,Type 2 Diabetes,22.7,120,Yes,5,29786.8,No
+P00707,2023-01-06,54,Male,Urban,Respiratory Infection,27.4,113,Yes,7,30160.62,No
+P00955,2024-07-28,13,Male,,Dengue,28.4,104,No,2,12898.21,No
+P00142,2023-06-06,26,Male,Urban,GASTROENTERITIS,27.0,116,No,1,6520.95,No
+P01193,05/05/2023,37,Male,  semi-urban ,Dengue,19.8,91,No,4,24819.21,No
+P00286,2024-11-16,71,Male,Semi-Urban,Type 2 Diabetes,31.6,138,No,8,37102.98,Yes
+P00845,2023-01-05,51,Male,Urban,Hypertension,17.5,138,No,5,19150.75,No
+P00086,2024-05-26,68,Male,Semi-Urban,Hypertension,25.6,144,No,8,42339.22,Yes
+P01038,not recorded,63,Female,Semi-Urban,Respiratory Infection,33.4,138,No,3,14759.56,No
+P00425,2023-11-01,60,Female,Semi-Urban,Respiratory Infection,22.1,128,No,4,19375.67,No
+P00855,2023-07-30,59,Male,Urban,Hypertension,30.9,148,unknown,5,26970.45,No
+P00673,2024-04-10,24,Male,Urban,Dengue,26.1,116,No,3,15305.93,No
+P01134,2024-07-11,56,Female,Semi-Urban,Fracture / Injury,27.1,113,No,4,49000.15,No
+P00390,2023-04-23,52,Male,Rural,Hypertension,31.2,148,No,3,17304.59,No
+P00033,2023-03-09,5,MALE,Semi-Urban,Fracture / Injury,23.2,90,No,1,26886.61,No
+P00347,2024-12-25,55,Male,Semi-Urban,Hypertension,21.7,124,No,4,16368.27,No
+P00163,2023-10-27,61,Male,Rural,Respiratory Infection,,130,No,8,38256.67,No
+P00958,2024-04-08,70,Other,Urban,Hypertension,19.1,,No,5,20141.06,No
+P00903,2023-06-10,50,Male,Semi-Urban,Respiratory Infection,29.1,130,No,6,25353.22,No
+P00408,2023-04-16,37,Male,Urban,Fracture / Injury,24.9,107,No,3,47768.05,No
+P00919,2023-07-06,47,Male,Urban,Respiratory Infection,18.0,133,No,4,17166.65,Yes
+P00192,2024-04-05,38,F,Semi-Urban,Fracture / Injury,23.4,104,No,3,30138.19,No
+P00403,2023-08-23,63,Male,Urban,Kidney Disease,23.7,121,No,5,67951.46,Yes
+P00533,2023-04-24,,F,Urban,Respiratory Infection,24.7,118,No,2,12248.84,No
+P00392,2023-05-12,49,female,Urban,Gastroenteritis,20.3,115,No,2,9384.67,No
+P00902,2023-01-31,32,Female,Urban,Gastroenteritis,24.8,97,No,1,6699.45,No
+P00698,2024-03-07,45,Male,Urban,Heart Disease,21.2,125,No,3,56964.86,Yes
+P00500,2023-11-08,42,Female,Semi-Urban,Hypertension,24.7,142,No,2,13764.46,No
+P01143,2024-11-11,51,Male,Urban,Hypertension,32.5,154,No,2,14103.39,No
+P00210,2024-07-23,32,Male,Semi-Urban,Fracture / Injury,17.6,97,No,5,55264.85,No
+P01076,2023-04-30,46,Female,Rural,Hypertension,24.2,141,No,3,18659.29,Yes
+P00939,2023-12-04,53,Male,Rural,Type 2 Diabetes,22.0,113,No,4,21479.93,Yes
+P00957,2023-10-20,51,Male,  urban ,Hypertension,26.0,145,No,5,19527.99,No
+P00264,2024-11-07,,Male,Urban,Type 2 Diabetes,22.5,,Yes,5,31993.33,No
+P01091,2024-01-03,18,Female,Urban,RESPIRATORY INFECTION,27.5,100,No,3,12894.78,No
+P00991,2023-09-08,49,M,Urban,Kidney Disease,24.2,106,No,5,49505.71,No
+P00394,2024-03-14,54,Female,Urban,Dengue,27.5,116,No,4,20772.78,No
+P00261,2024-08-03,35,Female,Semi-Urban,Dengue,25.6,107,No,3,23758.34,No
+P00687,2023-10-25,5,Male,Urban,Dengue,24.7,91,No,5,23049.33,No
+P00179,2024-10-20,11,Female,Semi-Urban,Fracture / Injury,24.0,108,No,3,47868.19,No
+P00884,2023-04-24,21,Female,Rural,Fracture / Injury,15.7,101,No,1,26300.32,No
+P00595,unknown,,Male,Urban,Hypertension,26.8,152,No,1,9013.93,No
+P00472,2024-08-10,16,MALE,Urban,Kidney Disease,30.8,103,No,3,39550.79,Yes
+P00296,2024-01-16,10,Female,Urban,Gastroenteritis,20.3,95,unknown,2,9604.49,No
+P00044,2023-09-17,15,Female,Semi-Urban,Dengue,21.6,93,No,3,15497.74,No
+P00810,2024-12-29,73,Female,Urban,Heart Disease,27.0,152,No,11,128267.96,No
+P00937,2023-04-26,250,Male,Urban,Respiratory Infection,19.6,104,No,2,9943.03,Yes
+P01167,2023-01-17,,Female,Urban,Gastroenteritis,22.0,96,No,1,6291.22,No
+P00593,2023-06-25,48,Female,Urban,Type 2 Diabetes,27.6,123,No,5,21255.12,No
+P00999,04/12/2024,82,Female,Urban,Type 2 Diabetes,26.1,128,No,6,33624.65,Yes
+P00437,2024-02-19,36,Male,Rural,Fracture / Injury,23.6,105,No,1,27325.77,No
+P00470,2024-11-13,59,Female,Urban,Hypertension,36.0,160,No,9,31614.04,Yes
+P00001,2023-03-07,32,Female,Semi-Urban,Respiratory Infection,22.6,96,No,2,10226.1,No
+P01026,2023-02-10,66,Female,Semi-Urban,Heart Disease,22.3,131,No,9,115881.4,Yes
+P00081,2024-11-18,76,Male,  urban ,Heart Disease,26.1,144,No,11,95547.58,Yes
+P00868,2024-09-04,21,Female,Rural,Gastroenteritis,23.6,101,No,1,5901.73,No
+P00197,2023-09-08,55,Female,Urban,Type 2 Diabetes,,126,No,9,37699.3,No
+P01019,2023-01-31,54,Female,Urban,Dengue,24.4,121,No,7,30053.48,No
+P00575,2023-01-06,29,Female,Urban,Dengue,24.6,108,No,3,19109.85,No
+P00056,2023-02-02,78,Male,Urban,Respiratory Infection,29.9,128,No,4,22429.86,No
+P00771,2024-04-21,52,Male,Rural,Type 2 Diabetes,24.3,129,No,5,22654.57,Yes
+P00026,2024-04-15,7,Female,,Gastroenteritis,15.5,84,No,4,19495.31,No
+P00043,2024-05-27,59,Male,,Respiratory Infection,25.0,120,No,5,22138.16,No
+P00554,2023-08-21,27,Male,Rural,Dengue,23.1,105,Yes,6,37160.81,No
+P00018,2023-04-04,46,female,Semi-Urban,Respiratory Infection,19.2,107,No,2,11186.99,No
+P01101,2023-12-17,55,Female,Urban,Type 2 Diabetes,23.6,109,No,3,13814.92,Yes
+P00130,2024-04-08,56,Male,Semi-Urban,Gastroenteritis,18.3,116,No,1,5852.2,No
+P01040,2024-08-27,44,Female,Urban,Hypertension,25.8,145,No,8,28977.32,No
+P01200,2024-03-29,51,Male,Semi-Urban,Type 2 Diabetes,19.4,108,No,4,30310.59,No
+P00996,2024-04-02,43,Female,Rural,Kidney Disease,27.0,118,No,11,99125.6,No
+P00318,15/06/2024,71,Female,Semi-Urban,Heart Disease,30.1,130,No,9,112615.27,Yes
+P00339,2023-05-29,46,Male,Urban,Hypertension,30.3,139,No,1,8404.86,No
+P00642,2024-10-31,56,Female,Urban,Type 2 Diabetes,22.4,115,No,8,43998.17,Yes
+P00323,2024-03-25,50,Male,Urban,Dengue,18.4,102,No,3,19738.45,No
+P00532,2023-05-02,54,Male,Urban,Type 2 Diabetes,22.0,112,No,5,22820.04,No
+P01032,2023-05-07,2,Male,Semi-Urban,Gastroenteritis,31.1,95,unknown,1,6244.86,No
+P00363,2023-06-13,46,Female,Urban,Dengue,17.6,113,No,3,20734.83,No
+P00117,2023-01-28,47,Male,Urban,Kidney Disease,19.3,112,No,4,51058.53,No
+P01190,2023-01-06,59,Female,Urban,Kidney Disease,29.0,117,No,10,93533.88,No
+P00606,2024-01-27,60,Female,Urban,Hypertension,24.0,144,No,5,30470.19,No
+P00856,2024-09-12,59,Male,Urban,Hypertension,21.4,131,Yes,3,18574.83,No
+P00784,2023-03-31,67,F,Rural,Hypertension,26.9,138,No,10,48426.48,No
+P01074,19/01/2024,33,Female,Urban,Fracture / Injury,26.6,109,No,4,44346.27,No
+P01077,2024-06-04,51,Male,Urban,Fracture / Injury,25.8,137,No,3,30083.79,No
+P00571,2024-11-24,45,Male,Urban,Heart Disease,19.3,138,No,7,103879.92,No
+P00352,2023-02-02,43,Male,Rural,Kidney Disease,27.1,108,No,6,71306.8,Yes
+P01196,unknown,36,Male,  urban ,Respiratory Infection,23.4,104,No,4,19284.35,Yes
+P00404,2024-12-11,65,Female,Urban,Hypertension,30.1,142,No,5,21426.12,No
+P00486,20/06/2023,69,Male,Urban,,27.4,132,No,2,16956.13,Yes
+P00712,2024-01-18,54,Female,Urban,Heart Disease,27.4,136,No,7,89801.72,No
+P00413,2023-07-24,56,Female,Urban,Hypertension,34.4,148,No,4,17080.6,No
+P01191,2023-10-31,60,Male,Urban,Hypertension,24.2,148,No,5,24796.42,Yes
+P00032,2023-06-16,64,Male,Semi-Urban,Heart Disease,23.1,141,No,6,65642.67,Yes
+P00256,16/04/2023,64,Female,Urban,Kidney Disease,22.9,126,No,10,82142.52,No
+P00603,2024-06-24,62,Female,Semi-Urban,FRACTURE / INJURY,,117,No,8,67902.38,No
+P01009,20/06/2024,30,Male,Urban,Dengue,25.5,101,Yes,4,20520.19,No
+P00034,2024-02-10,35,Female,Semi-Urban,Gastroenteritis,15.1,101,No,2,10874.49,No
+P00785,2023-12-16,56,Male,Urban,Heart Disease,31.6,140,No,7,77305.48,No
+P00164,2023-10-25,38,Female,Semi-Urban,Gastroenteritis,34.5,122,No,3,14912.72,No
+P01058,2024-07-18,14,Male,Semi-Urban,Gastroenteritis,26.1,100,No,4,11589.24,No
+P01063,2023-04-16,74,Female,Urban,Kidney Disease,32.5,148,No,13,109722.49,Yes
+P00833,31/02/2023,59,Male,Urban,Hypertension,26.4,133,Yes,2,11913.85,No
+P00761,2023-05-09,49,Male,Urban,Type 2 Diabetes,21.8,96,No,7,26973.07,No
+P00292,2023-07-15,15,Male,Urban,Respiratory Infection,22.2,95,No,3,18232.47,No
+P00757,2024-06-23,39,Male,Semi-Urban,Kidney Disease,24.1,103,No,9,95431.84,No
+P01039,2023-11-16,64,Female,Urban,Hypertension,35.2,156,No,5,34982.37,No
+P00497,2023-03-28,43,Female,Rural,Respiratory Infection,26.9,107,No,8,32859.45,Yes
+P00620,13/04/2023,,Male,Urban,Respiratory Infection,30.1,112,No,2,11465.94,No
+P00097,2023-06-25,59,Female,Rural,Hypertension,28.6,150,No,6,21669.57,Yes
+P00514,2024-08-19,93,Female,Rural,Heart Disease,14.5,146,No,16,181960.1,No
+P00945,2023-04-05,41,Male,Rural,Respiratory Infection,24.2,116,Yes,4,15621.83,No
+P00324,2024-10-31,58,Female,Rural,Heart Disease,25.3,,No,5,62313.88,Yes
+P01059,2023-11-07,60,Male,Urban,Kidney Disease,20.7,124,No,8,82751.09,No
+P00566,2023-06-23,64,Female,Rural,Type 2 Diabetes,,126,No,3,16331.32,No
+P00100,2023-04-13,31,Female,Urban,Type 2 Diabetes,29.4,100,No,4,21316.01,Yes
+P00731,2024-06-16,48,Female,Semi-Urban,Gastroenteritis,21.2,110,No,5,16058.77,No
+P00670,2023-04-07,30,Male,Urban,Fracture / Injury,26.3,126,No,4,40015.04,No
+P00911,2024-07-17,34,Female,Urban,Fracture / Injury,21.5,106,No,6,56261.64,No
+P00944,2023-12-13,44,Male,Rural,Kidney Disease,26.3,124,unknown,7,74558.5,Yes
+P00372,2024-04-28,14,Male,Urban,Dengue,20.0,101,No,1,8093.75,No
+P00505,2023-07-20,,Male,Rural,Fracture / Injury,21.2,116,No,8,71742.07,No
+P00705,2023-04-05,48,Female,Semi-Urban,Heart Disease,28.1,140,Yes,9,135159.43,No
+P00979,2023-09-14,1,Female,,Dengue,22.4,85,No,3,19732.53,No
+P00916,2023-12-02,,Female,Urban,Type 2 Diabetes,22.5,107,No,4,23030.37,No
+P00078,2023-06-15,50,Female,Urban,Fracture / Injury,26.3,98,No,3,36835.63,No
+P00370,2024-07-18,23,Male,Urban,Fracture / Injury,21.5,82,Yes,3,32542.06,No
+P00801,2023-01-09,51,M,Semi-Urban,Gastroenteritis,29.0,118,No,1,4878.41,No
+P00907,2023-10-28,28,Male,Semi-Urban,Respiratory Infection,22.8,98,No,3,14223.05,No
+P00474,2023-12-08,54,Male,,Kidney Disease,19.6,120,No,7,73696.71,Yes
+P00183,2023-12-30,45,Female,Urban,Dengue,25.0,110,No,2,15997.06,No
+P00004,2023-11-17,51 yrs,Female,Semi-Urban,Hypertension,16.7,145,No,5,22839.96,No
+P00030,2023-11-21,69,Male,Urban,Hypertension,27.8,154,No,6,28943.4,No
+P00360,01/07/2024,31,Male,Semi-Urban,Respiratory Infection,21.1,98,No,3,13095.02,No
+P01156,2024-03-05,25,Female,Urban,Gastroenteritis,24.5,110,No,4,10139.27,No
+P00665,2024-03-12,55,Male,Urban,Hypertension,29.1,135,No,4,16448.38,Yes
+P00741,2023-13-45,42,Female,Semi-Urban,Dengue,28.2,118,No,3,18801.48,No
+P00418,2023-03-31,22,Male,Semi-Urban,Gastroenteritis,29.3,95,No,2,8522.89,No
+P00144,2023-10-26,40,female,Urban,Dengue,22.8,104,No,2,15796.52,Yes
+P01198,2024-12-18,4,Male,Rural,Gastroenteritis,16.5,85,No,2,8834.05,No
+P00129,2024-02-25,33,Male,Urban,Dengue,22.7,,No,3,12589.5,No
+P00229,2024-02-04,80,F,Urban,Respiratory Infection,26.8,129,No,4,16447.74,No
+P00883,2023-11-25,34,male,Urban,Gastroenteritis,26.6,112,No,5,17023.41,No
+P00941,2024-05-20,66,Female,  urban ,Respiratory Infection,23.6,134,No,3,16643.26,No
+P00636,2024-05-16,46,Male,Rural,Hypertension,34.1,137,No,5,27512.41,Yes
+P00758,2023-10-08,26,Male,Urban,Dengue,31.5,109,No,5,21690.09,No
+P00519,??,64,Female,Urban,Kidney Disease,22.4,128,No,17,146287.02,No
+P00251,2023-05-12,1,Female,Semi-Urban,Respiratory Infection,20.3,81,No,3,14757.37,No
+P00576,2023-10-01,53,Female,Urban,Hypertension,21.8,147,No,3,15245.81,No
+P00294,2023-08-31,57,Male,Urban,Type 2 Diabetes,27.7,136,No,2,15424.73,Yes
+P00510,2023-06-23,30,Female,Semi-Urban,Respiratory Infection,22.1,100,No,2,12345.61,No
+P00962,2023-10-26,10,Female,Semi-Urban,Dengue,23.0,88,No,1,11536.16,No
+P00826,08/03/2023,39,Female,Semi-Urban,Type 2 Diabetes,26.4,111,Yes,2,13302.57,No
+P00925,2023-07-01,72,Female,Urban,Respiratory Infection,21.5,134,No,4,16751.49,No
+P00638,2023-08-06,17,Male,Urban,Dengue,30.8,101,No,2,12815.02,No
+P00417,2024-12-09,69,female,Semi-Urban,Hypertension,25.6,142,No,6,32838.07,No
+P00779,18/07/2023,22,Other,Urban,Fracture / Injury,30.1,114,No,4,48299.71,No
+P00742,2024-07-11,39,Female,Urban,FRACTURE / INJURY,22.1,105,No,8,60534.59,No
+P00118,2023-04-13,1,Female,Semi-Urban,DENGUE,22.9,89,No,1,13520.73,No
+P00517,2024-10-06,6,M,Rural,Dengue,28.9,92,No,2,14756.66,No
+P00448,2024-11-29,49,Female,Rural,Hypertension,20.4,124,No,6,29579.94,No
+P00186,2023-11-23,47,Female,Urban,Fracture / Injury,17.3,98,Yes,3,38813.18,Yes
+P00091,2023-11-15,53,F,Urban,Kidney Disease,26.0,123,No,8,68699.46,No
+P00541,2024-06-02,70,Female,Urban,Type 2 Diabetes,26.5,118,No,2,14458.99,Yes
+P01178,2023-05-21,64,Male,Urban,Hypertension,19.8,140,Yes,3,18075.52,No
+P01066,2023-10-11,77,Female,Rural,Kidney Disease,24.8,127,No,9,118589.94,No
+P00143,2023-07-22,46,Male,Urban,Kidney Disease,33.0,119,No,5,72127.45,Yes
+P00260,2024-03-05,40,Female,Rural,Dengue,23.9,103,No,4,22204.26,No
+P00359,2023-03-08,47,Female,Urban,Type 2 Diabetes,29.2,120,No,4,22156.38,No
+P00449,2024-01-16,45,Male,Urban,Gastroenteritis,,109,Yes,2,7321.0,No
+P00249,2024-07-29,41,Female,Semi-Urban,Type 2 Diabetes,27.6,115,No,6,26280.7,No
+P00224,2023-05-28,57,MALE,Urban,Hypertension,27.3,148,No,3,16695.31,No
+P00306,2023-04-13,64,Male,Rural,HEART DISEASE,27.9,133,No,7,72592.72,No
+P00493,2024-07-04,34,Male,Urban,Fracture / Injury,22.4,,No,5,57304.34,Yes
+P01005,2023-04-04,64,MALE,Urban,Heart Disease,30.6,157,No,4,89975.12,No
+P01129,11/02/2024,13,Male,  urban ,Dengue,24.1,85,No,3,16388.33,No
+P00752,2023-04-19,51,Female,Semi-Urban,Respiratory Infection,22.9,114,No,6,20505.6,No
+P00528,2023-04-16,11,Male,Rural,Dengue,22.8,91,No,1,9242.88,No
+P01006,2024-11-04,,Female,Urban,Gastroenteritis,,85,No,3,11793.12,No
+P00762,2024-02-09,33,Female,Rural,Respiratory Infection,22.4,106,No,3,17416.14,No
+P00657,2024-07-14,13,F,Urban,Dengue,18.2,95,No,2,12855.21,No
+P01078,2023-05-02,45,Male,Semi-Urban,Hypertension,21.5,141,Yes,7,31506.54,No
+P00708,2024-02-23,16,Male,Urban,Gastroenteritis,20.4,99,No,2,N/A,No
+P01060,2023-08-16,65,Male,Rural,Heart Disease,21.7,134,No,10,115897.81,No
+P00641,2024-05-05,57,Female,Semi-Urban,Hypertension,23.9,144,No,3,16419.0,No
+P00946,2023-03-29,63,Female,Urban,Hypertension,25.5,137,No,2,18249.8,Yes
+P00987,26/03/2024,43,Male,  urban ,Fracture / Injury,30.2,112,No,9,79410.63,No
+P00549,2024-01-13,36 yrs,Male,Semi-Urban,Kidney Disease,26.4,110,Yes,6,78878.04,No
+P00513,2024-09-06,62,Male,Urban,HYPERTENSION,28.9,154,No,3,20809.91,No
+P00483,2023-07-03,46,Male,Urban,Kidney Disease,17.8,95,No,7,70631.2,No
+P00586,2024-11-07,26,Female,Rural,Gastroenteritis,19.7,103,No,1,6421.52,No
+P01177,20/08/2023,55,Female,Semi-Urban,Hypertension,27.4,141,unknown,2,11386.11,No
+P00775,2024-09-10,,Male,Urban,Dengue,24.5,118,No,3,14445.49,No
+P00291,2024-08-13,77,Male,Urban,Type 2 Diabetes,28.4,121,No,8,33666.88,No
+P01080,03/09/2024,54,MALE,Urban,Hypertension,33.6,160,No,5,27116.41,No
+P00154,2023-08-03,36,Male,Rural,Dengue,29.7,111,No,2,14625.08,No
+P00523,2023-05-21,,Male,Rural,Fracture / Injury,25.3,127,Yes,2,30102.3,No
+P00986,2024-04-21,38,Male,Semi-Urban,Type 2 Diabetes,26.3,119,No,3,23484.12,No
+P00420,2024-01-06,62,Female,Urban,Heart Disease,30.5,155,No,11,112621.96,No
+P00490,2024-03-18,31,Female,Semi-Urban,Fracture / Injury,26.0,115,No,2,33008.15,No
+P00581,2023-03-10,19,Male,Semi-Urban,Dengue,25.4,89,No,2,14017.58,No
+P00570,2024-02-22,57,Male,Urban,Hypertension,23.8,135,No,6,26219.78,No
+P00222,2023-11-30,35,Female,Urban,Dengue,17.0,109,No,3,19639.67,No
+P00082,2023-11-16,49,Female,Semi-Urban,Kidney Disease,31.9,117,unknown,11,120472.8,Yes
+P00512,2024-06-29,21,Female,Semi-Urban,Dengue,24.2,89,No,1,8308.19,No
+P00879,2024-02-05,38,Female,Rural,Respiratory Infection,22.8,101,No,3,19317.64,No
+P00597,2024-02-28,60,Male,Urban,Hypertension,26.8,142,No,2,12393.66,No
+P01081,2024-11-03,2,Male,Urban,Respiratory Infection,23.6,82,No,1,7480.84,No
+P00038,2024-08-27,74,Male,Urban,Kidney Disease,25.3,129,No,13,135702.56,No
+P00045,2023-02-19,11,Male,Urban,Gastroenteritis,24.8,86,No,2,10006.18,Yes
+P01157,2023-03-29,17,male,Rural,Dengue,21.6,85,No,2,11900.53,No
+P00836,2024-07-21,1,Female,Urban,Fracture / Injury,21.2,83,No,1,24630.6,No
+P00061,2024-11-05,75,Male,Urban,Kidney Disease,32.5,139,unknown,7,71493.83,No
+P00591,2024-08-08,76,Female,Urban,Heart Disease,25.6,158,Yes,5,73325.24,No
+P00250,2023-01-31,25 yrs,Female,Urban,Gastroenteritis,23.4,96,No,2,8560.13,No
+P00098,2024-05-13,1,Male,  urban ,Fracture / Injury,18.1,81,No,3,28975.97,No
+P00567,2023-06-16,71,Female,Rural,Type 2 Diabetes,23.7,124,No,5,28775.23,No
+P00272,2023-01-17,52,M,Urban,Respiratory Infection,21.0,105,No,7,29011.3,Yes
+P00830,2023-01-22,16,Female,Semi-Urban,Fracture / Injury,18.4,82,No,6,59294.69,No
+P00886,2024-06-21,42,Female,Urban,Respiratory Infection,24.7,116,No,4,15713.27,No
+P00547,2023-11-10,,female,Urban,Heart Disease,19.0,142,No,17,158191.49,No
+P00344,2024-01-12,42,Male,Rural,Fracture / Injury,18.1,119,unknown,5,58816.46,No
+P00882,2024-09-14,58,Female,Urban,Kidney Disease,26.1,130,No,10,112419.47,Yes
+P00188,2023-10-06,67,Male,Urban,Hypertension,29.8,151,No,3,19800.02,No
+P00540,2023-01-16,52,Male,Rural,Kidney Disease,16.6,111,No,6,56363.59,Yes
+P01137,2024-06-13,21,Other,Semi-Urban,Fracture / Injury,0,107,No,5,42129.45,No
+P00685,2023-05-04,34,Male,Rural,Dengue,15.6,,No,3,21648.92,No
+P00649,2024-12-03,26,Female,Urban,Type 2 Diabetes,28.4,105,No,2,16007.76,No
+P00159,2024-01-05,44,Male,Rural,Hypertension,25.4,138,No,5,23237.91,No
+P00718,2023-13-45,65,Female,Semi-Urban,Kidney Disease,29.8,129,No,12,118697.43,Yes
+P01147,24/01/2024,70,Female,Rural,Hypertension,23.7,142,No,7,26669.42,No
+P00803,2024-01-12,50,Female,Urban,Heart Disease,17.8,140,No,7,71589.37,No
+P01028,2023-07-25,7,Female,Semi-Urban,FRACTURE / INJURY,22.5,94,No,4,54230.65,No
+P01016,2024-09-04,60,Female,Urban,Heart Disease,24.9,132,No,10,139684.55,No
+P00935,2023-11-20,62,Female,Urban,Type 2 Diabetes,24.4,128,No,4,19413.94,Yes
+P00003,2024-04-23,65,Male,Urban,Kidney Disease,20.6,122,Yes,10,106198.48,No
+P00304,2024-10-17,64,Female,Semi-Urban,Heart Disease,26.4,135,No,3,52552.79,Yes
+P00948,2023-04-09,20,Male,Urban,Respiratory Infection,29.7,113,No,4,16672.99,No
+P00185,2023-12-29,30,Female,Urban,Gastroenteritis,25.4,123,No,1,7166.42,No
+P00851,2024-12-17,57,Female,Urban,Kidney Disease,26.8,118,Yes,5,45470.69,Yes
+P00400,2023-08-15,65,Male,Urban,Type 2 Diabetes,31.5,129,Yes,6,28369.79,No
+P00717,2024-01-14,56,Male,Semi-Urban,Type 2 Diabetes,27.3,117,No,5,27816.61,No
+P00572,2023-11-01,12,Female,Urban,Fracture / Injury,24.6,83,No,4,37175.36,No
+P00664,2023-05-28,45,Male,  semi-urban ,Fracture / Injury,30.7,121,unknown,2,40246.67,No
+P00331,2024-02-04,47,Female,Semi-Urban,Kidney Disease,27.3,117,No,6,55141.23,Yes
+P01014,2023-08-18,48,female,Rural,Type 2 Diabetes,27.4,116,No,4,18745.8,No
+P00135,2024-08-04,36,Female,Urban,DENGUE,22.5,88,No,2,17732.67,No
+P00666,2024-05-22,67,Male,Urban,Hypertension,27.3,145,Yes,7,23185.81,No
+P00788,2024-05-16,53,Male,Urban,Hypertension,24.2,141,No,3,20702.05,No
+P00430,2024-06-06,36,Male,Urban,Respiratory Infection,26.0,134,unknown,3,20222.78,No
+P00149,2024-08-23,75,Female,,Hypertension,23.8,142,No,6,28929.73,No
+P01096,2023-02-28,24,male,Semi-Urban,Respiratory Infection,19.1,98,No,1,10461.96,No
+P00611,2024-09-01,18,Male,Rural,Gastroenteritis,22.0,107,No,2,7585.24,No
+P00193,2024-03-19,64,male,Urban,Hypertension,28.1,140,No,4,22176.3,No
+P00686,2024-08-08,53,Male,Rural,Heart Disease,23.9,119,Yes,7,90869.39,Yes
+P00175,2024-05-24,11,Male,Semi-Urban,Gastroenteritis,28.8,96,No,2,11001.68,No
+P00968,20/08/2023,29,Male,Rural,Fracture / Injury,20.6,93,No,7,71657.66,No
+P01175,2023-01-07,30,F,Urban,Hypertension,24.6,116,No,3,19790.89,No
+P00226,2023-08-12,87,Female,Semi-Urban,Hypertension,30.6,148,No,5,21543.72,Yes
+P00531,13/03/2024,44,Female,Semi-Urban,Gastroenteritis,29.0,98,No,2,6859.9,No
+P01127,2024-09-16,17,Female,Rural,Dengue,25.1,98,No,1,9831.28,No
+P00357,2023-04-21,30,M,Urban,Gastroenteritis,23.4,99,Yes,2,9814.94,No
+P00299,2023-07-28,15,Male,Semi-Urban,Dengue,26.3,97,No,3,17220.31,No
+P00200,2024-12-04,76,Male,Urban,Type 2 Diabetes,0,130,No,4,22070.74,No
+P00823,2023-04-10,49,MALE,Urban,Type 2 Diabetes,29.7,117,No,5,26838.87,No
+P01139,2024-06-27,1,Male,Urban,Respiratory Infection,23.9,85,No,3,15102.29,Yes
+P01007,2024-09-13,14,Female,Rural,Gastroenteritis,25.2,104,No,2,8926.67,No
+P00492,2024-09-26,8,Female,,Dengue,16.5,91,No,3,15961.03,No
+P00459,2024-09-06,37,Other,Semi-Urban,Gastroenteritis,21.3,105,No,2,11872.12,No
+P00876,2024-01-04,26,Female,Urban,Dengue,19.8,94,No,4,20355.09,No
+P00170,2023-01-17,55,Male,Semi-Urban,Kidney Disease,,118,Yes,11,82783.06,Yes
+P00349,2023-05-13,42,Female,,DENGUE,25.5,110,No,6,26280.05,No
+P00904,2024-10-08,12,Male,Urban,Dengue,22.4,88,No,3,14504.44,No
+P00195,2024-12-02,41,Female,Urban,Hypertension,20.6,118,No,4,23441.67,No
+P00439,2023-03-01,17,Female,Semi-Urban,Fracture / Injury,22.6,104,No,4,57277.41,No
+P00438,2024-11-09,81,Male,Rural,Type 2 Diabetes,28.9,,Yes,7,28798.54,No
+P00095,2024-10-18,75,Female,Urban,Hypertension,28.1,144,No,6,19539.41,Yes
+P00538,2023-03-26,77,Female,Urban,,20.8,124,No,8,93561.97,No
+P00910,2023-03-09,60,Female,Urban,Heart Disease,20.0,130,No,7,85413.31,Yes
+P00237,2024-04-29,60,M,Semi-Urban,Type 2 Diabetes,21.2,121,Yes,6,22457.94,No
+P00136,2023-08-11,,Female,Semi-Urban,Dengue,26.6,95,No,4,22335.63,No
+P00350,01/05/2023,53,Female,Urban,Kidney Disease,27.7,128,No,7,96607.64,Yes
+P00867,2024-08-22,34,Female,Urban,,17.0,99,No,3,18593.73,No
+P00314,25/07/2023,,Male,Urban,Dengue,23.4,95,No,2,14673.34,No
+P00972,2023-11-02,16,Female,Urban,Dengue,20.0,90,No,1,10918.58,No
+P01130,2024-04-19,34,Female,Semi-Urban,Respiratory Infection,31.3,100,unknown,5,21916.29,No
+P00215,2024-06-22,81,Female,Urban,Hypertension,28.2,148,No,7,41567.18,Yes
+P01052,2023-09-24,17,Male,Urban,Gastroenteritis,20.6,100,No,2,7364.89,No
+P00366,2024-01-15,26,Female,Urban,Gastroenteritis,20.1,114,No,3,9008.2,No
+P01150,2024-09-14,56,F,Urban,Gastroenteritis,30.2,129,No,2,7502.48,No
+P01075,2023-12-08,,Male,Urban,Dengue,26.6,112,Yes,3,13517.72,No
+P00749,17/08/2023,58,Female,Urban,,21.7,124,No,8,81314.04,No
+P00125,2024-09-17,2,Female,Urban,Fracture / Injury,18.5,92,No,1,24970.7,No
+P00561,2024-01-28,,Male,Urban,Respiratory Infection,25.5,127,Yes,5,28289.23,No
+P00887,2023-02-08,56,Male,Urban,Heart Disease,27.4,142,Yes,7,105111.08,No
+P01119,2024-06-12,62,Female,Urban,Hypertension,29.5,146,Yes,5,19023.24,No
+P00111,2023-07-22,29,Male,Semi-Urban,Gastroenteritis,27.2,101,No,1,7941.27,No
+P01144,09/09/2024,23,Other,Semi-Urban,Respiratory Infection,25.2,95,No,2,13207.87,No
+P00773,2023-01-04,54,Female,Urban,Hypertension,30.0,137,No,5,22925.09,No
+P01031,2023-12-23,69,Male,Urban,Type 2 Diabetes,,132,No,10,58449.43,Yes
+P00908,2023-05-07,44,Female,Rural,Hypertension,25.2,140,No,5,22549.11,No
+P01114,2023-08-02,46,Female,Urban,Type 2 Diabetes,22.7,118,No,5,33048.25,No
+P00577,2024-11-07,30,Female,Rural,Gastroenteritis,24.8,93,No,3,11963.77,No
+P00371,2023-09-03,30,Female,Semi-Urban,Dengue,17.5,95,No,2,14158.35,No
+P01155,2023-08-11,180,Male,Urban,DENGUE,29.3,102,No,2,16982.92,No
+P00828,2024-10-17,32,Female,Semi-Urban,Dengue,24.0,107,Yes,3,21122.46,No
+P00301,2023-09-23,62,Female,  urban ,Type 2 Diabetes,31.8,118,No,7,22035.92,No
+P00310,2023-03-21,54,Male,  semi-urban ,Hypertension,26.4,135,No,4,19666.93,No
+P00422,2024-05-22,1,male,Rural,Dengue,28.1,80,No,1,8350.8,No
+P00616,2024-04-12,78,Male,Rural,Heart Disease,30.8,152,Yes,11,104329.68,Yes
+P00812,2024-10-04,57,Male,Urban,KIDNEY DISEASE,21.0,107,No,9,97816.69,No
+P01030,2023-09-02,75,Female,Rural,Kidney Disease,26.9,122,No,14,162052.72,No
+P00087,2023-03-13,36,Female,Urban,Heart Disease,28.3,114,No,3,51938.38,No
+P00482,2024-08-29,49,Male,  urban ,Heart Disease,24.4,135,Yes,4,65462.1,No
+P00085,2024-04-05,47,Male,Semi-Urban,TYPE 2 DIABETES,35.3,114,No,5,22204.91,No
+P00025,2024-07-25,61,Female,Urban,Fracture / Injury,19.5,117,No,5,58561.89,No
+P00119,2023-06-29,42,MALE,Urban,Type 2 Diabetes,18.6,105,No,6,32629.84,No
+P00898,2023-02-09,,Female,Urban,Kidney Disease,23.2,116,No,8,79396.9,Yes
+P01022,2023-02-22,49,Male,Urban,Dengue,27.2,112,No,2,14837.47,No
+P01025,2024-08-23,48,Male,Urban,Dengue,21.6,112,No,4,18582.82,No
+P00487,2023-09-02,62,Male,Urban,Kidney Disease,35.1,125,unknown,14,126843.52,No
+P00093,2024-09-07,34,Female,Urban,Gastroenteritis,29.5,120,No,2,8819.1,No
+P00943,31/02/2023,59,Male,Semi-Urban,TYPE 2 DIABETES,22.0,113,No,8,32630.14,No
+P00755,2024-02-10,55,female,Rural,Gastroenteritis,25.1,121,No,1,6608.63,No
+P00178,2023-04-28,73,Female,Semi-Urban,TYPE 2 DIABETES,31.1,132,Yes,11,61529.4,No
+P00747,2024-01-25,31,Male,Urban,Fracture / Injury,18.5,100,No,4,49093.58,No
+P01079,02/11/2023,68,Female,  urban ,Type 2 Diabetes,28.0,117,No,5,34863.16,Yes
+P00009,2023-05-28,60,Male,Rural,Heart Disease,21.5,114,Yes,5,59971.72,No
+P00315,2023-06-28,11,Female,Urban,Fracture / Injury,25.4,83,No,1,27347.67,No
+P00109,2023-12-11,67,Male,Rural,Type 2 Diabetes,25.4,113,No,3,16882.94,Yes
+P00573,2023-07-26,45,Female,Semi-Urban,Dengue,20.1,99,No,4,23802.77,No
+P00921,2024-09-29,8,Female,Semi-Urban,Dengue,15.7,85,No,1,10863.15,No
+P01099,2023-01-31,17,Female,Urban,Fracture / Injury,26.6,100,No,4,50725.64,No
+P00909,2023-09-29,46,MALE,Urban,Dengue,23.5,111,No,3,19298.15,No
+P00841,2023-07-31,45,Female,Semi-Urban,Dengue,25.1,110,No,3,19445.46,No
+P00976,2023-06-14,66,Male,Urban,Heart Disease,22.7,145,No,7,92577.63,No
+P00864,18/07/2024,58,Female,Urban,Kidney Disease,21.9,114,No,3,51328.18,Yes
+P00890,2023-07-17,1,female,Urban,Dengue,20.2,89,No,3,21540.65,No
+P01171,2024-04-04,62,Male,Urban,Heart Disease,23.0,141,No,8,136056.81,No
+P00847,2023-04-25,31,Female,Semi-Urban,Gastroenteritis,24.2,107,No,3,12188.93,No
+P00687,2023-10-25,5,Male,Urban,Dengue,24.7,91,No,5,23049.33,No
+P01200,2024-03-29,51,Male,Semi-Urban,Type 2 Diabetes,19.4,108,No,4,30310.59,No
+P00700,2023-03-11,51 yrs,Female,Rural,,28.1,122,Yes,4,29248.82,No
+P00732,2023-11-03,36,Male,Urban,Respiratory Infection,30.2,102,No,2,10539.42,No
+P00411,2023-05-08,39,Male,Urban,Respiratory Infection,25.4,124,No,3,14362.77,No
+P00275,02/11/2023,55,Male,Urban,Hypertension,16.3,140,No,3,14823.9,No
+P00367,2023-12-10,57,Female,Urban,Respiratory Infection,23.9,111,No,5,21997.36,No
+P00625,2024-03-17,70,Female,Semi-Urban,Heart Disease,30.0,152,No,11,115048.04,No
+P00361,2024-09-10,51,Female,Urban,Type 2 Diabetes,23.8,109,No,4,24235.78,No
+P00276,2023-12-19,41,Female,Urban,Fracture / Injury,29.2,115,No,5,47250.72,No
+P00476,2024-07-27,46,Other,Urban,Heart Disease,26.0,123,No,7,97523.58,No
+P00240,2024-04-03,16,Female,  urban ,Gastroenteritis,21.6,,No,4,16973.76,No
+P00132,2024-02-09,33,Female,Rural,Fracture / Injury,24.4,109,No,7,79285.46,No
+P00444,2023-12-24,19,Female,Urban,Gastroenteritis,22.3,104,No,4,21690.62,No
+P00714,2024-07-12,42,Male,Urban,Gastroenteritis,36.2,116,No,3,9194.52,Yes
+P00802,2023-08-09,65,Female,Rural,Type 2 Diabetes,24.5,122,No,7,32955.98,No
+P01103,2024-11-02,22,Male,Urban,Dengue,24.9,100,No,2,14681.68,No
+P00212,2024-06-08,53,Female,Semi-Urban,Hypertension,30.2,145,No,2,12777.03,No
+P00691,2024-12-29,38,F,Semi-Urban,Gastroenteritis,25.5,95,No,4,15210.02,No
+P00692,2024-08-04,18,Male,Urban,Dengue,25.6,104,No,2,13437.49,No
+P00852,2024-08-08,59,Female,Semi-Urban,Hypertension,26.6,144,No,6,25908.58,No
+P00421,2024-11-09,55,Female,Urban,Hypertension,25.0,132,No,5,29938.26,No
+P01013,2023-06-29,67,Female,  urban ,HYPERTENSION,26.9,140,No,2,15014.44,No
+P00107,2024-07-24,41,Female,Urban,Dengue,26.7,128,No,5,26401.88,No
+P00839,2023-01-11,11,Female,Urban,Respiratory Infection,27.0,92,No,1,7414.66,No
+P01126,08/09/2024,57,Male,Semi-Urban,Kidney Disease,26.1,131,No,4,46904.24,Yes
+P00326,2023-06-18,9,Other,Urban,Respiratory Infection,27.9,100,No,2,13517.43,No
+P00258,2023-03-17,57,Male,  semi-urban ,Respiratory Infection,25.5,128,Yes,4,17144.15,No
+P00075,2024-05-16,23,Female,Rural,Gastroenteritis,24.8,104,No,1,5367.76,No
+P00651,24/12/2023,,Female,Urban,Kidney Disease,34.1,117,No,14,110770.35,Yes
+P01000,2024-01-10,53,Female,Rural,Respiratory Infection,26.2,121,No,5,25220.81,No
+P00150,2023-02-12,55,Female,Semi-Urban,Gastroenteritis,33.1,129,No,5,13133.08,No
+P00711,2024-05-11,2,Male,Semi-Urban,Gastroenteritis,24.2,85,No,2,7396.86,No
+P00465,2023-01-05,62,Female,Urban,Heart Disease,21.5,139,No,13,140988.09,No
+P00123,2024-04-23,10,Male,Urban,Fracture / Injury,20.6,80,No,1,24299.78,No
+P00402,22/07/2024,32,Female,Semi-Urban,Dengue,22.6,103,No,4,19057.67,No
+P00766,2024-07-24,47,M,  urban ,Type 2 Diabetes,21.2,109,No,5,25443.91,No
+P00217,2023-02-27,67,Female,Rural,Type 2 Diabetes,29.7,130,No,5,26958.92,No
+P00973,2023-12-15,77,Male,Semi-Urban,Heart Disease,26.4,144,No,13,145528.72,Yes
+P00677,2024-02-29,31,Male,Urban,Gastroenteritis,27.5,86,No,1,7545.29,No
+P00862,2024-11-09,44,Male,Rural,Respiratory Infection,23.4,108,No,3,18883.97,No
+P00451,2024-12-02,32,Male,Urban,Respiratory Infection,16.8,104,No,4,16670.2,Yes
+P00583,2023-03-20,43,Female,Urban,Fracture / Injury,27.5,105,No,2,39602.5,No
+P00409,2024-11-14,31,Female,Urban,Dengue,14.0,102,No,3,19144.54,No
+P00116,2024-02-20,58,Male,Urban,Kidney Disease,27.2,116,No,8,131137.28,No
+P01138,2023-09-25,54,Male,Rural,,21.3,118,No,4,16713.69,Yes
+P00831,2023-06-29,30,Female,Rural,,19.6,96,No,2,7433.14,No
+P00585,2023-10-23,1,Male,Rural,Respiratory Infection,31.2,97,No,2,13908.11,No
+P00036,2023-02-16,48,Female,Rural,Type 2 Diabetes,21.3,110,No,6,30333.74,No
+P00578,2024-01-18,12,Female,Urban,Respiratory Infection,25.1,101,No,2,14455.52,No
+P00631,2024-06-22,44,Male,Urban,Hypertension,31.8,140,Yes,5,23866.88,Yes
+P00460,2023-03-19,7,Male,Urban,Respiratory Infection,16.1,94,No,2,16031.1,No
+P00194,2023-09-22,42,Female,Semi-Urban,Gastroenteritis,26.6,116,No,2,8178.15,No
+P01116,2023-12-25,57,Male,Semi-Urban,Fracture / Injury,28.6,129,Yes,5,47787.46,No
+P00658,07/04/2024,,Male,Urban,Hypertension,23.1,138,No,4,22813.46,Yes
+P00184,2024-05-24,42,Female,Urban,TYPE 2 DIABETES,21.5,105,No,3,21957.71,No
+P00849,2024-08-22,40,Male,Semi-Urban,Hypertension,19.4,138,Yes,2,15298.85,No
+P00066,2023-08-27,54,Female,Rural,Type 2 Diabetes,34.8,114,No,3,20022.32,No
+P00734,2024-07-20,57,Male,Urban,Kidney Disease,24.0,131,No,13,168925.12,No
+P00381,2023-01-04,45,Other,  rural ,Fracture / Injury,18.1,101,No,8,52249.23,No
+P00325,2024-12-13,14,Male,Rural,Respiratory Infection,16.3,90,No,2,11597.79,No
+P00124,11/12/2023,54,Male,Urban,Kidney Disease,19.7,116,No,8,96810.19,Yes
+P00730,2024-04-25,22,Male,Urban,Fracture / Injury,20.1,108,No,4,41760.24,No
+P00998,2023-09-21,56,Female,Rural,Fracture / Injury,15.0,119,No,5,48905.57,No
+P00704,2023-05-06,64,Female,Semi-Urban,Kidney Disease,26.8,,No,9,84998.29,Yes
+P00010,2023-03-10,46,Male,Urban,Hypertension,28.8,139,No,3,15986.7,No
+P01117,28/12/2024,41,Male,Rural,Type 2 Diabetes,28.5,108,No,7,28958.02,Yes
+P00610,2024-09-18,66,Female,Semi-Urban,Hypertension,27.7,137,No,3,14314.5,No
+P00722,2024-11-11,55,Male,Rural,Hypertension,21.5,124,No,4,20060.87,No
+P00290,2023-12-13,45,Male,Urban,Type 2 Diabetes,28.2,118,Yes,10,N/A,No
+P00221,2023-04-04,150,Male,Rural,Dengue,24.9,101,No,3,22901.31,No
+P00468,2024-03-11,81,Female,Semi-Urban,Hypertension,33.3,156,No,3,18247.21,No
+P00754,2024-11-15,30,Female,Rural,Gastroenteritis,22.8,129,No,2,7822.47,No
+P00781,2024-10-03,64,Male,Urban,Hypertension,29.4,149,No,3,N/A,No
+P00637,2023-06-22,66,Female,Rural,Type 2 Diabetes,30.1,107,No,5,24043.49,No
+P00630,2023-09-25,55,Other,Semi-Urban,Kidney Disease,24.7,120,No,8,77949.61,No
+P00121,2023-11-18,17,Female,Rural,Dengue,18.9,96,No,2,19432.31,No
+P00965,2024-11-24,13,Male,Urban,Gastroenteritis,14.4,92,No,1,7502.97,No
+P00928,2023-08-09,44,Female,Urban,Kidney Disease,21.8,115,No,8,100779.35,No
+P01083,2024-12-01,,Male,Rural,Hypertension,21.3,143,No,6,22023.28,No
+P00749,17/08/2023,58,Female,Urban,,21.7,124,No,8,81314.04,No
+P01033,2024-06-18,40 yrs,Female,  urban ,Fracture / Injury,21.9,95,No,5,38592.45,No
+P00984,2024-04-18,8,Female,Rural,Gastroenteritis,25.7,104,No,1,5681.56,No
+P00199,2023-09-05,61,Male,Urban,Hypertension,23.3,131,No,6,25540.9,Yes
+P00219,2023-11-23,60,Male,Urban,Kidney Disease,24.7,126,Yes,4,47036.11,Yes
+P00342,2023-08-01,58,Female,Semi-Urban,Hypertension,21.1,134,No,4,21457.25,No
+P00604,2023-04-09,55,Male,  semi-urban ,Type 2 Diabetes,28.1,127,No,14,59011.91,No
+P01104,2023-04-21,76,Female,Urban,Respiratory Infection,23.9,125,No,2,15815.89,No
+P01127,2024-09-16,17,Female,Rural,Dengue,25.1,98,No,1,9831.28,No
+P00308,2024-02-10,43,MALE,Semi-Urban,Heart Disease,25.8,125,No,9,100457.8,Yes
+P00728,2023-03-06,54,Female,Urban,Hypertension,30.4,142,No,5,22665.53,No
+P00171,19/03/2023,38,Female,Urban,Kidney Disease,25.2,117,No,9,100136.81,Yes
+P01089,2024-04-20,1,M,Semi-Urban,Gastroenteritis,27.2,89,No,1,6452.17,No
+P00783,2023-03-31,62,Male,Semi-Urban,RESPIRATORY INFECTION,21.2,134,No,5,28709.75,No
+P00778,2023-03-28,1,Female,Urban,Fracture / Injury,29.3,107,No,2,26649.89,No
+P00156,28/04/2024,29,M,Rural,Gastroenteritis,21.0,108,Yes,2,9786.99,No
+P00302,2024-08-27,44,Male,Urban,Fracture / Injury,27.5,130,No,3,33771.02,No
+P00721,12/04/2023,-3,Female,Urban,Type 2 Diabetes,25.9,107,No,3,12811.06,Yes
+P00860,2024-08-08,54,Female,Urban,Respiratory Infection,,121,No,2,12678.67,No
+P01158,2024-09-13,25,Male,Urban,Dengue,21.8,104,No,3,N/A,No
+P00992,2024-02-06,57,Female,Semi-Urban,Kidney Disease,28.8,136,No,9,99534.89,No
+P00005,2023-11-13,64,female,Rural,HYPERTENSION,27.4,144,No,6,25464.04,No
+P00668,2024-09-21,62,Male,Urban,Respiratory Infection,23.5,117,No,6,25165.5,No
+P00307,2023-08-09,56,Male,Semi-Urban,HEART DISEASE,21.5,130,No,4,61073.15,No
+P00336,2024-08-13,22,Male,Urban,Dengue,26.7,95,No,1,9566.74,No
+P00874,2023-04-02,1,Male,Urban,Gastroenteritis,30.0,81,No,3,11598.05,No
+P00440,2023-10-18,51,Female,Semi-Urban,Kidney Disease,23.8,130,No,4,55685.79,No
+P00285,2023-11-19,53,Male,  semi-urban ,Type 2 Diabetes,26.2,105,No,3,16437.19,No
+P00959,2024-12-11,33,Female,Rural,RESPIRATORY INFECTION,23.7,97,No,1,8830.15,No
+P00559,2024-08-02,49,Male,Rural,Dengue,27.3,113,No,5,26519.76,No
+P00706,2024-02-17,53,Male,Semi-Urban,Fracture / Injury,20.3,121,No,4,54832.86,No
+P00337,2024-12-05,72,Female,Urban,Heart Disease,24.8,157,No,7,N/A,Yes
+P00878,2024-06-28,37,Female,Urban,Dengue,20.4,105,No,3,17026.42,No
+P00475,2024-04-08,56,MALE,Urban,Hypertension,22.3,136,No,5,22205.34,No
+P00295,2024-02-03,40,Female,Urban,Type 2 Diabetes,18.6,98,No,3,17580.31,No
+P00167,2023-08-23,,Male,Urban,HYPERTENSION,29.7,130,No,1,10513.8,Yes
+P00843,2024-10-26,23,F,Semi-Urban,RESPIRATORY INFECTION,24.3,90,No,3,14907.51,No
+P00380,2023-07-11,32,Male,Urban,Kidney Disease,29.8,88,No,6,76418.09,No
+P00208,2024-12-09,41,Male,Semi-Urban,RESPIRATORY INFECTION,,111,No,5,22136.32,No
+P00682,2023-04-11,69,Male,Semi-Urban,TYPE 2 DIABETES,18.7,118,No,4,31869.28,No
+P00956,22/03/2024,50,Male,Semi-Urban,Heart Disease,24.7,,No,8,63158.35,No
+P00218,2023-03-12,68,M,Semi-Urban,TYPE 2 DIABETES,25.9,136,No,9,33426.97,Yes
+P00201,2023-09-25,52,F,Urban,Fracture / Injury,16.7,101,unknown,5,56671.07,No
+P01112,2023-06-20,16,Male,Rural,Dengue,14.0,81,No,2,11300.98,No
+P00893,2024-01-17,81,Male,Urban,Hypertension,29.8,157,No,6,26626.01,No
+P01125,2024-09-06,10,Female,Rural,Respiratory Infection,23.1,89,No,1,8593.73,No
+P00680,15/11/2024,1,Female,Urban,Gastroenteritis,21.5,98,No,1,6425.74,No
+P00467,2023-05-02,29,Female,Urban,Respiratory Infection,17.9,95,No,3,14175.42,No
+P01008,??,68,Female,Semi-Urban,Respiratory Infection,26.4,132,No,3,15545.87,No
+P00900,2024-03-26,62,Male,Urban,Hypertension,33.4,148,No,4,17906.81,No
+P00977,2023-03-11,44,Female,Urban,Respiratory Infection,,108,No,4,26330.22,No
+P00502,2024-04-21,17,Female,Urban,Gastroenteritis,23.7,96,No,1,5655.56,No
+P00748,2023-08-18,7,Male,Semi-Urban,Gastroenteritis,25.2,97,No,2,7921.37,No
+P00650,12/09/2024,55,MALE,Urban,Kidney Disease,29.6,148,Yes,7,88046.49,No
+P00152,2023-07-25,27,male,Rural,Dengue,20.9,96,No,3,17585.98,No
+P00019,2024-09-05,56,Female,Urban,Heart Disease,,125,No,9,104146.39,No
+P00263,2023-08-08,19,Male,Urban,Dengue,20.4,91,No,1,8607.1,No
+P00396,2024-10-01,45,Female,Urban,Kidney Disease,23.0,112,No,7,90747.02,No
+P00374,01/10/2023,27,Male,Rural,Dengue,25.0,96,No,2,15228.01,No
+P00980,2024-02-18,31,Female,Urban,Dengue,23.9,101,No,5,23111.42,No
+P00064,2024-12-08,1,Female,Urban,Respiratory Infection,20.2,90,No,2,11939.26,Yes
+P00671,2024-11-27,70,Female,Semi-Urban,Hypertension,29.3,160,No,5,23008.33,No
+P01037,2024-10-21,21,Female,Urban,Dengue,26.4,100,No,2,15813.39,No
+P00362,2024-10-13,64,F,Urban,Respiratory Infection,24.7,124,No,3,13426.42,No
+P00869,2023-11-23,34,Male,Urban,Respiratory Infection,23.0,90,No,4,15729.05,No
+P00693,2024-11-11,8,Male,Urban,Respiratory Infection,22.6,117,No,5,26107.59,No
+P00238,2023-11-12,17,male,Urban,Respiratory Infection,18.4,91,No,1,11234.02,Yes
+P01188,13/03/2024,54,Male,Urban,TYPE 2 DIABETES,26.9,122,No,7,36329.07,No
+P00674,2023-03-11,64,Female,Urban,Hypertension,26.9,150,No,3,16427.67,No
+P00456,2024-02-10,61,Female,Semi-Urban,Heart Disease,22.0,137,No,11,113889.86,No
+P00147,2023-01-26,25,Male,Semi-Urban,Fracture / Injury,25.5,90,No,6,64649.9,No
+P00694,2024-11-22,28,M,Urban,Respiratory Infection,23.9,108,No,3,17132.38,No
+P00293,2024-11-28,23,Male,Semi-Urban,Dengue,19.3,100,No,2,16361.73,No
+P00446,2024-04-29,50,Other,Semi-Urban,Type 2 Diabetes,26.0,116,No,7,24993.62,No
+P00065,2023-10-28,75,Female,Urban,KIDNEY DISEASE,27.1,129,No,16,115064.4,Yes
+P01027,2023-02-26,46,Male,Rural,TYPE 2 DIABETES,28.9,120,No,4,N/A,No
+P01062,2024-05-17,28,Male,Rural,Respiratory Infection,24.6,108,Yes,2,11372.26,No
+P01041,2024-05-31,7 yrs,Male,Urban,Gastroenteritis,22.8,83,No,2,8897.33,No
+P00602,2024-07-23,28,Female,Urban,Dengue,25.5,89,No,3,13735.2,No
+P00113,2024-02-11,42,Male,Urban,Respiratory Infection,24.5,113,No,4,19597.93,No
+P00174,2024-06-12,66,Female,Urban,Type 2 Diabetes,24.2,118,No,6,33952.41,Yes
+P00120,2023-03-25,57,Female,Urban,Heart Disease,27.7,144,No,6,71669.01,No
+P00745,04/08/2024,12,Male,Rural,Respiratory Infection,28.6,103,No,2,13490.05,No
+P00662,2024-06-21,54,Female,Urban,Heart Disease,20.9,122,No,6,69087.62,No
+P00827,2024-05-12,250,Female,,Dengue,18.0,89,No,2,14925.23,Yes
+P00433,2024-08-26,45,Male,Semi-Urban,Dengue,31.2,134,No,7,31529.08,Yes
+P01184,2023-11-24,26,Female,Urban,Fracture / Injury,24.0,111,No,5,49476.67,No
+P00710,2023-12-07,48,F,Urban,Gastroenteritis,23.8,112,No,2,10578.5,No
+P01189,2024-02-19,42,Female,Semi-Urban,Respiratory Infection,18.9,101,No,5,18452.57,Yes
+P00068,2023-09-28,14,Female,Urban,Fracture / Injury,21.0,90,No,2,30030.91,No
+P00071,04/08/2024,75,Female,Urban,Kidney Disease,24.6,139,No,7,71482.35,No
+P00969,03/11/2024,59,Male,Urban,Heart Disease,26.4,132,No,7,110137.73,No
+P01070,2023-01-08,29,Female,Urban,Hypertension,27.4,118,No,4,16729.93,Yes
+P00435,14/11/2023,76,Female,Urban,HEART DISEASE,25.1,147,No,8,85508.64,No
+P00364,2024-10-15,27,Male,Urban,Dengue,,112,No,2,14678.13,No
+P01187,2023-04-15,28,Male,Urban,Respiratory Infection,27.7,104,No,4,20637.93,No
+P00920,2024-04-10,73,Male,  rural ,Hypertension,30.0,149,No,7,24131.7,No
+P00104,2023-01-06,58,Female,Rural,Type 2 Diabetes,24.7,114,No,5,22009.12,No
+P00089,2024-07-15,22,Female,Urban,Dengue,23.5,101,No,4,21976.53,No
+P00491,2024-11-13,38,Female,Urban,Gastroenteritis,24.7,98,unknown,1,6486.42,No
+P00786,2024-03-06,46,Female,Semi-Urban,Hypertension,24.6,133,No,2,8186.84,No
+P01086,2024-09-05,61,Male,Rural,Kidney Disease,25.7,125,No,7,98635.48,Yes
+P00333,2023-08-15,48,Female,Semi-Urban,Type 2 Diabetes,30.6,116,unknown,7,39997.06,No
+P00426,2023-05-27,22,Female,,Respiratory Infection,26.5,103,No,2,13950.41,No
+P00808,2023-03-22,48,Female,Semi-Urban,Gastroenteritis,22.2,103,No,4,14915.33,No
+P00859,2024-05-04,36,Male,,Respiratory Infection,26.9,119,No,5,19157.06,No
+P00747,2024-01-25,31,Male,Urban,Fracture / Injury,18.5,100,No,4,49093.58,No
+P01133,2024-08-03,21,female,Rural,Dengue,21.7,116,No,2,19067.46,No
+P00950,2023-07-23,66,Male,Urban,TYPE 2 DIABETES,26.6,120,No,5,20611.09,No
+P00277,2023-12-08,56,Male,Rural,Heart Disease,32.8,143,Yes,6,78660.89,No
+P00609,2024-12-07,29,Female,Rural,Dengue,22.9,81,unknown,1,8162.86,No
+P00283,2024-05-05,82,Female,Rural,Heart Disease,0,143,No,11,127439.27,No
+P00994,2023-11-12,63,Female,Urban,Type 2 Diabetes,28.9,129,No,8,53052.25,No
+P01088,2024-12-24,22,F,Urban,Dengue,15.5,89,No,5,26525.95,No
+P00101,2024-08-31,34,Male,Urban,Dengue,27.0,108,No,2,18057.22,No
+P00982,2024-05-28,37,Female,Urban,Fracture / Injury,22.3,98,No,3,34989.11,No
+P00153,2024-11-01,44,male,Urban,Type 2 Diabetes,25.9,114,No,5,25178.83,No
+P00546,2023-02-09,54,Female,Semi-Urban,Fracture / Injury,25.5,116,No,1,17128.9,No
+P00278,2024-07-26,26,Female,Urban,RESPIRATORY INFECTION,24.0,91,No,2,11416.56,No
+P00252,2023-12-28,17,Female,Urban,Fracture / Injury,19.2,82,No,5,52925.23,No
+P01057,2023-11-25,68,Male,Urban,Type 2 Diabetes,27.8,135,No,9,50453.95,No
+P00099,2024-04-10,72,Male,Rural,Kidney Disease,20.3,118,No,10,137705.49,No
+P00484,2023-13-45,20,M,Rural,Fracture / Injury,21.0,104,No,1,30643.12,No
+P00499,08/11/2024,46,female,Rural,Hypertension,25.8,129,No,5,22864.0,No
+P00166,18/08/2024,52,Female,Urban,Heart Disease,16.7,127,unknown,4,57271.18,No
+P00804,2024-11-02,67,Female,Rural,Respiratory Infection,26.7,123,No,2,14063.38,No
+P01021,2023-02-10,,Male,Urban,Respiratory Infection,21.4,114,No,2,11161.59,No
+P00471,2024-06-23,62,Male,Rural,Hypertension,33.8,144,Yes,3,18141.6,No
+P01035,2023-02-18,1,Male,  urban ,Gastroenteritis,25.7,99,No,1,7123.54,No
+P00469,2023-05-13,21,Female,Urban,Fracture / Injury,21.6,99,No,2,31206.16,No
+P00901,2023-01-04,82,Female,Rural,Hypertension,27.7,159,No,6,25829.0,No
+P00379,2023-10-05,66,Male,Urban,Kidney Disease,24.9,,No,6,74354.38,No
+P00626,2023-06-20,35,Male,Rural,Kidney Disease,23.2,111,No,7,65459.64,No
+P00269,2024-03-23,73,Female,Urban,Hypertension,18.8,147,No,6,27035.85,No
+P00094,2023-10-11,31,Male,Semi-Urban,Dengue,19.0,93,No,3,22290.73,No
+P00942,2023-10-23,79,Male,Urban,,18.6,119,No,3,17098.93,Yes
+P00207,2024-07-12,15,Female,Rural,Dengue,26.6,93,No,-2,21744.25,No
+P00346,2023-07-07,61,M,Urban,Kidney Disease,24.6,122,No,7,78838.62,No
+P00233,2023-01-15,60,Male,Semi-Urban,Type 2 Diabetes,29.4,132,No,4,24408.92,No
+P00515,2024-12-02,,Male,Semi-Urban,Respiratory Infection,27.6,116,No,3,14129.01,Yes
+P00590,2024-09-08,37,Male,Semi-Urban,Dengue,22.7,115,No,3,18794.57,No
+P00478,2023-01-14,42,Male,Urban,Type 2 Diabetes,26.9,102,Yes,5,23317.96,No
+P00203,2023-12-28,65,Male,Urban,Hypertension,27.4,152,No,7,26216.31,No
+P00735,2023-06-02,49,Other,Semi-Urban,Hypertension,29.4,148,No,8,38303.51,No
+P00612,2023-12-05,56,Male,Urban,Heart Disease,22.6,128,No,4,54592.46,No
+P00216,2023-07-19,55,Female,Urban,Gastroenteritis,,,No,5,17548.35,No
+P00953,2024-03-25,62,Male,Rural,Hypertension,23.5,145,No,4,16410.17,No
+P00915,2024-03-08,7,Female,Rural,Fracture / Injury,19.4,87,No,2,31505.48,No
+P00049,2024-05-10,35,Other,Urban,Gastroenteritis,26.8,105,No,3,10055.53,No
+P00672,2024-03-25,56,female,Urban,Type 2 Diabetes,21.5,,No,3,17729.85,No
+P00934,2024-04-19,30,Female,Semi-Urban,Respiratory Infection,25.0,118,No,4,17704.43,No
+P00736,2024-05-05,21,Male,Semi-Urban,Gastroenteritis,28.7,105,No,2,8397.42,No
+P00442,2023-08-08,,Female,Urban,Type 2 Diabetes,32.2,130,No,1,13006.15,No
+P01110,2023-02-02,42,Male,Urban,Type 2 Diabetes,31.8,120,No,6,24189.29,Yes
+P00746,24/09/2023,40,male,Semi-Urban,Respiratory Infection,30.9,99,No,2,14501.8,No
+P01097,2024-09-02,56,Female,Urban,Hypertension,,145,No,6,27965.49,Yes
+P00088,2023-08-17,2,Male,Semi-Urban,Fracture / Injury,22.3,85,No,1,24354.51,No
+P00021,2024-01-01,56,Female,Rural,,25.9,145,No,9,98867.67,No
+P00857,2023-06-29,31,Female,Urban,Dengue,18.1,98,No,3,18499.0,No
+P00441,2024-12-12,41,Female,Rural,DENGUE,29.0,112,No,2,13580.59,No
+P01050,2023-03-29,52,male,Urban,Hypertension,23.9,132,No,7,29771.25,Yes
+P00764,2024-11-15,60,Male,Semi-Urban,Kidney Disease,27.2,128,Yes,15,187148.88,No
+P00760,2024-06-17,32,Female,Rural,DENGUE,25.6,100,No,3,19159.29,No
+P00897,2024-01-08,45,Female,Semi-Urban,Gastroenteritis,22.2,99,No,1,6439.49,No
+P00552,2023-10-15,1,Male,Rural,Dengue,16.3,92,No,3,16597.25,No
+P00339,2023-05-29,46,Male,Urban,Hypertension,30.3,139,No,1,8404.86,No
+P00607,2023-08-25,62,Male,Urban,Kidney Disease,22.8,118,No,9,104164.31,Yes
+P00007,2023-03-04,61,female,Semi-Urban,Type 2 Diabetes,27.7,118,No,5,27691.48,No
+P00821,2023-01-18,25,Female,Semi-Urban,Respiratory Infection,31.1,109,No,4,22571.68,No
+P01153,2023-11-11,,Male,Semi-Urban,Hypertension,29.5,165,Yes,5,23487.61,Yes
+P00811,2023-02-02,25,Female,  rural ,Fracture / Injury,27.9,105,No,3,29242.79,No
+P00270,2024-03-07,30,Female,Urban,Respiratory Infection,23.2,103,No,7,49328.2,Yes
+P00905,2023-12-02,51,Female,,Kidney Disease,20.2,114,No,9,96762.67,No
+P00690,2024-07-26,59,Female,Urban,Hypertension,28.9,149,No,4,19415.68,No
+P01105,2023-08-12,70,Male,,Kidney Disease,27.4,126,No,10,103772.52,No
+P00008,2024-05-24,43,MALE,Rural,Gastroenteritis,22.3,106,No,2,8494.75,No
+P00455,2024-03-12,62,Male,Urban,Heart Disease,20.3,133,No,9,131141.25,No
+P00051,2024-07-09,6,Male,Urban,Gastroenteritis,27.2,96,No,3,9418.08,No
+P00105,05/08/2024,10,female,Urban,Respiratory Infection,23.1,107,No,2,11049.56,No
+P01174,2023-05-10,36,Male,Urban,Type 2 Diabetes,27.0,119,No,4,21711.37,No
+P00316,2024-04-27,44,Female,Semi-Urban,Kidney Disease,22.3,107,No,7,104925.98,No
+P00162,2024-04-30,74,Male,Semi-Urban,Kidney Disease,17.9,130,Yes,7,73527.77,No
+P00525,2023-08-21,36,Female,Semi-Urban,Fracture / Injury,25.4,112,No,8,76070.0,No
+P00050,2024-07-22,1,Male,Urban,Dengue,19.7,87,No,1,10971.64,No
+P00574,2023-02-06,15,Male,,Dengue,21.6,,No,3,19263.39,No
+P00729,2023-12-23,1,Male,Semi-Urban,Gastroenteritis,26.0,88,No,1,5097.5,No
+P01128,2024-04-11,39,Male,Urban,Hypertension,28.5,144,No,2,13541.57,No
+P01168,2023-10-19,1,Male,Urban,Fracture / Injury,20.0,,No,4,44527.13,No
+P00975,2023-04-19,39,Male,Semi-Urban,Dengue,23.9,122,Yes,3,23256.07,No
+P00406,2024-01-02,40,Female,Urban,Respiratory Infection,23.2,109,No,2,11498.15,No
+P00181,2024-11-16,85,Female,Semi-Urban,Type 2 Diabetes,31.3,,No,10,43864.31,No
+P00558,2024-10-01,35,Male,Semi-Urban,Hypertension,19.1,129,No,4,23782.31,No
+P00619,2023-02-14,76,Female,Semi-Urban,Respiratory Infection,24.4,116,No,6,27427.23,No
+P00023,2023-05-14,58,F,Rural,Type 2 Diabetes,19.0,99,No,9,43024.76,No
+P00236,2024-06-09,25,Female,Semi-Urban,Dengue,21.8,107,No,2,13864.07,No
+P00656,2024-01-25,25,Female,Semi-Urban,Dengue,20.5,100,No,3,19156.8,No
+P00266,2024-02-29,22,Male,Urban,Respiratory Infection,27.7,,No,3,12912.42,No
+P00168,2023-05-03,56,Other,Semi-Urban,,36.5,143,No,5,25537.55,No
+P00548,2024-03-08,52,MALE,Urban,Fracture / Injury,24.3,122,No,6,57523.74,No
+P00423,2024-07-14,54,Female,Urban,Heart Disease,24.6,139,No,11,119958.89,No
+P01087,2024-08-08,37,Male,Rural,Gastroenteritis,23.5,112,No,2,9010.76,No
+P00202,26/10/2024,21,Female,Semi-Urban,Respiratory Infection,21.8,91,No,2,11327.39,No
+P01011,2023-07-16,36,Female,Urban,Type 2 Diabetes,21.7,98,Yes,5,27935.34,No
+P00128,2024-07-13,49,Male,Semi-Urban,,26.3,127,No,3,22593.64,No
+P01029,2024-02-18,49,Male,Urban,Type 2 Diabetes,24.8,108,No,6,30282.63,No
+P00667,2024-01-03,66,Male,Semi-Urban,Hypertension,22.5,128,No,5,22516.44,No
+P01181,2024-03-20,72,Female,Urban,Respiratory Infection,24.7,126,No,7,37704.37,No
+P00373,2023-10-27,55,Male,Urban,Hypertension,26.3,143,No,7,32245.38,No
+P00102,2023-05-27,1,Male,Urban,Dengue,24.8,92,No,-2,13480.55,No
+P00813,2024-05-15,40,Female,Rural,Gastroenteritis,25.3,108,No,2,10975.43,No
+P00889,2023-01-12,45,Male,Urban,Heart Disease,27.4,130,No,10,142911.48,No
+P00506,2023-11-28,24,Male,Urban,Gastroenteritis,16.3,90,Yes,3,11933.72,No
+P00027,22/10/2023,24,Male,Urban,Dengue,28.2,119,No,2,11780.29,No
+P00431,2023-03-03,69,Female,Rural,Heart Disease,26.0,131,No,10,95320.04,No
+P00780,2024-09-13,25,Female,Urban,Dengue,31.0,,No,4,17490.5,No
+P00912,2023-05-15,73,Other,,Respiratory Infection,22.3,115,No,5,20100.11,Yes
+P00622,2023-12-16,40,female,Urban,Kidney Disease,19.4,114,No,8,N/A,No
+P00596,2024-08-09,31,Male,Urban,Dengue,22.1,102,Yes,2,17500.85,No
+P00243,2023-03-11,65,Male,Semi-Urban,Hypertension,27.1,132,Yes,3,17506.67,No
+P00079,2024-02-17,22,Female,Urban,Respiratory Infection,21.9,97,No,2,9369.54,No
+P00524,2024-08-25,49,Male,Urban,Type 2 Diabetes,27.5,115,No,4,22650.51,No
+P00527,2024-11-05,65,Male,Urban,Kidney Disease,20.9,129,No,12,108783.19,No
+P00313,2023-03-28,16,Female,Urban,Respiratory Infection,29.7,104,No,3,17428.42,No
+P00695,2023-03-07,56,Female,Urban,Fracture / Injury,,117,No,7,65574.77,No
+P00815,2024-07-22,48,Female,Urban,Hypertension,23.7,147,Yes,5,18627.53,Yes
+P00407,2023-11-14,10,Male,Urban,Fracture / Injury,22.3,99,No,1,26680.15,No
+P00560,2024-09-14,62,Female,Urban,Type 2 Diabetes,26.1,112,No,7,35488.31,No
+P01085,2023-05-27,32,Female,Semi-Urban,Fracture / Injury,25.4,107,No,3,43104.13,No
+P00645,2024-07-17,42,Female,Semi-Urban,Dengue,30.3,110,No,6,22340.11,No
+P01124,2023-06-28,36,Male,Semi-Urban,Respiratory Infection,25.9,104,No,2,9550.15,No
+P00753,2023-03-05,61,Male,Semi-Urban,Type 2 Diabetes,32.8,130,No,7,32840.25,Yes
+P01132,not recorded,60,Male,Urban,Type 2 Diabetes,29.8,120,Yes,3,16579.78,Yes
+P00738,2023-09-01,41,Male,Semi-Urban,Type 2 Diabetes,30.8,124,No,4,20073.94,No
+P00416,2024-05-10,27,Female,Urban,Kidney Disease,18.1,105,No,6,64758.73,Yes
+P00769,2023-04-13,70,Male,Semi-Urban,Respiratory Infection,19.0,123,No,5,22118.51,Yes
+P01094,2023-10-14,73,Male,,Respiratory Infection,28.4,136,Yes,5,25636.66,No
+P00684,2024-12-01,22,Female,Urban,Fracture / Injury,18.5,95,No,1,27787.4,No
+P00074,2023-04-05,72,Female,Rural,HYPERTENSION,26.5,137,No,3,15410.22,No
+P01034,18/08/2023,,Male,Urban,,26.2,142,No,3,21032.48,Yes
+P00877,2024-01-30,30,Female,Urban,Dengue,29.2,109,No,4,25367.69,No
+P00697,2024-06-11,199,Male,Urban,GASTROENTERITIS,29.0,113,No,1,5724.67,No
+P00464,2023-11-03,15,Male,Semi-Urban,Gastroenteritis,29.1,95,No,4,15445.74,No
+P00196,2023-03-06,42,Female,Rural,Dengue,22.8,119,No,3,18886.35,No
+P01197,2024-06-05,52,Female,Urban,Hypertension,26.4,143,No,4,17113.63,No
+P00481,2023-07-30,79,Female,Urban,Heart Disease,34.8,162,No,16,143029.22,No
+P00608,2024-01-11,42,Female,Urban,Respiratory Infection,23.7,109,No,1,8086.48,No
+P00452,07/11/2024,18,Male,Semi-Urban,Dengue,21.5,96,No,1,7679.95,No
+P00059,2024-06-27,57,Female,Urban,Heart Disease,28.2,123,No,6,91230.24,No
+P00632,2023-08-28,44 yrs,Other,Rural,Hypertension,23.6,113,No,4,22065.85,No
+P00543,2023-05-23,15,Male,Rural,Dengue,25.5,106,No,1,8134.09,No
+P00131,2024-02-18,66,Female,Urban,Kidney Disease,24.0,107,No,6,78328.68,No
+P00369,2023-01-17,55,Female,Urban,Respiratory Infection,21.6,114,No,2,11243.05,No
+P01176,2023-09-05,32,Female,Rural,Dengue,28.9,113,No,2,13881.27,No
+P01107,2023-06-28,22,Female,Semi-Urban,Dengue,18.8,102,No,2,14888.52,No
+P00412,2023-06-17,16,Female,Semi-Urban,Dengue,23.0,86,No,3,20530.19,No
+P00634,2023-10-05,21,Male,Urban,Fracture / Injury,23.6,119,Yes,4,35468.47,No
+P00618,2023-07-14,74,Male,Urban,Hypertension,25.6,156,No,10,54385.64,No
+P00599,2024-04-03,62,Female,Semi-Urban,Heart Disease,27.2,144,No,5,94897.0,No
+P00817,2023-02-01,60,Male,Semi-Urban,Type 2 Diabetes,30.2,,No,8,42512.08,Yes
+P00401,30/12/2024,34,Male,Urban,Respiratory Infection,24.0,100,No,4,21145.48,No
+P01186,2023-08-13,21,Male,Urban,,23.8,107,Yes,2,11643.71,No
+P00271,2023-08-04,60,Male,Semi-Urban,Type 2 Diabetes,30.2,134,No,5,26809.3,Yes
+P00076,2023-12-14,73,Male,Urban,Hypertension,29.0,154,No,5,23778.7,No
+P00311,2024-05-01,23,Female,  semi-urban ,Gastroenteritis,19.3,84,No,2,9816.5,No
+P00504,2024-09-26,54,Female,Semi-Urban,Hypertension,24.6,,Yes,1,7516.14,No
+P01047,2023-06-25,33,Male,Semi-Urban,Respiratory Infection,25.9,105,No,3,14455.58,Yes
+P00084,2024-08-31,60,F,Urban,Heart Disease,30.5,144,unknown,7,78347.99,No
+P00545,2024-08-30,13,Female,Urban,Dengue,22.4,104,No,2,19247.61,No
+P00341,2024-04-09,49,Male,Urban,Hypertension,25.0,137,No,2,13970.18,No
+P01123,2023-07-16,75,Female,Rural,Kidney Disease,26.3,120,No,-2,116237.08,Yes
+P00244,2024-04-20,40,Male,Semi-Urban,Kidney Disease,25.7,125,No,6,57782.66,No
+P00113,2024-02-11,42,Male,Urban,Respiratory Infection,24.5,113,No,4,19597.93,No
+P00850,2024-03-18,29,Female,Urban,Dengue,28.1,117,No,4,25961.0,No
+P00479,2024-04-30,25,Female,Urban,Gastroenteritis,25.0,104,No,3,14642.33,No
+P00140,2023-11-16,42,Female,Urban,Hypertension,23.2,126,No,3,16539.97,No
+P01053,2024-01-02,30,Male,Urban,Dengue,24.1,107,No,3,23831.47,No
+P00046,2024-12-10,50,Female,Urban,Type 2 Diabetes,32.4,130,No,3,24690.62,No
+P00782,2024-04-10,26,Male,Urban,Fracture / Injury,27.5,99,No,2,30244.45,No
+P01133,2024-08-03,21,female,Rural,Dengue,21.7,116,No,2,19067.46,No
+P01095,2023-08-29,73,F,Semi-Urban,Heart Disease,18.5,,No,11,152653.54,No
+P00432,24/06/2024,24,Female,Semi-Urban,Fracture / Injury,19.2,106,No,5,61049.82,No
+P00385,2023-01-24,42,Female,Urban,Respiratory Infection,20.9,115,No,4,18710.18,No
+P00743,2024-04-08,69,Male,Urban,Type 2 Diabetes,27.1,118,No,6,22632.82,No
+P00997,2024-01-20,43,Female,Semi-Urban,Gastroenteritis,23.3,120,No,2,9525.47,No
+P00072,2023-05-19,14,Male,Urban,Gastroenteritis,26.5,98,No,2,8050.93,No
+P00838,25/05/2023,81,MALE,Urban,Heart Disease,25.8,150,No,10,131595.72,No
+P00553,28/08/2024,47,Male,Urban,Fracture / Injury,25.0,113,No,4,53295.64,No
+P00846,2023-01-04,47,Female,Rural,Fracture / Injury,28.0,113,No,4,52672.48,No
+P01082,2024-12-24,24,Female,Urban,Respiratory Infection,21.3,106,No,4,17794.5,No
+P00617,2023-07-02,36,Male,Urban,Respiratory Infection,22.6,110,No,6,30964.45,Yes
+P00211,2023-07-10,42,Female,Rural,Heart Disease,21.2,132,No,10,82735.98,No
+P01192,2023-07-23,38,Male,Urban,Dengue,26.6,98,No,1,11028.34,No
+P00966,2024-03-06,76,Female,Rural,Hypertension,29.1,151,No,4,20730.43,No
+P00327,2023-06-22,64,Male,Urban,Hypertension,20.0,146,No,2,12021.62,Yes
+P00108,2024-05-01,43,Male,Urban,Hypertension,26.3,140,No,7,32287.49,No
+P00158,2024-02-12,,Female,Semi-Urban,Gastroenteritis,28.6,104,No,2,9652.9,No
+P00057,2024-02-04,53,Male,Urban,Type 2 Diabetes,29.9,123,Yes,7,35826.78,Yes
+P00509,2023-07-16,34,Male,Urban,Fracture / Injury,22.4,110,Yes,5,52043.47,No
+P00716,2024-08-07,47,Male,Urban,Type 2 Diabetes,28.3,116,No,3,19645.46,No
+P00853,2024-12-05,,F,Urban,Hypertension,24.0,127,No,7,40452.32,Yes
+P00894,2024-12-17,41,MALE,Semi-Urban,Gastroenteritis,24.1,117,No,3,10311.97,No
+P00954,2023-11-09,26,female,Urban,Respiratory Infection,23.0,112,No,2,11015.88,No
+P00918,2024-07-27,40,Male,Rural,Dengue,,94,No,5,23104.61,No
+P00759,2023-04-04,48,Male,Urban,Kidney Disease,28.2,122,No,13,129455.1,No
+P00262,2023-05-05,1,Female,Semi-Urban,Gastroenteritis,22.9,94,No,1,5720.93,No
+P00348,2024-11-15,24,Female,Urban,Fracture / Injury,0,109,unknown,3,N/A,No
+P00279,2023-02-17,38,Male,Semi-Urban,Gastroenteritis,30.1,122,No,2,9309.29,No
+P00951,2023-03-10,59,Male,Urban,Heart Disease,32.6,128,No,8,91188.63,No
+P00427,2024-09-23,58,Male,Urban,Hypertension,25.9,141,No,4,23714.98,Yes
+P00923,2023-11-23,45,Female,Semi-Urban,Heart Disease,27.2,133,No,6,95159.78,No
+P01048,15/03/2024,67,Male,Semi-Urban,Hypertension,24.6,159,Yes,3,12089.54,No
+P00466,2024-12-07,49,Female,Urban,Respiratory Infection,19.6,120,No,5,22891.29,No
+P00895,2024-07-01,20,Male,Urban,Dengue,24.7,91,No,2,11590.69,No
+P00653,2023-05-28,68,Male,Rural,Type 2 Diabetes,23.1,126,No,4,21694.07,Yes
+P01045,2024-06-02,63,Male,Urban,Hypertension,32.3,149,No,1,8622.41,Yes
+P01084,2024-02-11,44,Female,Semi-Urban,Type 2 Diabetes,27.6,115,No,5,23431.49,No
+P00495,2023-07-31,30,Female,Semi-Urban,Dengue,23.3,106,No,4,24300.8,No
+P00176,2023-12-04,53,Female,Semi-Urban,Type 2 Diabetes,29.3,130,No,3,17516.32,No
+P00936,18/11/2024,11,Female,Semi-Urban,Fracture / Injury,21.4,94,No,1,24805.27,No
+P01043,2023-10-31,61,Male,Semi-Urban,Respiratory Infection,20.8,118,No,5,24020.28,No
+P00115,05/01/2024,50,Male,Semi-Urban,Type 2 Diabetes,23.5,107,No,4,24774.53,Yes
+P00639,2024-08-02,39,Male,Urban,Type 2 Diabetes,23.8,98,No,4,27615.48,No
+P00417,2024-12-09,69,female,Semi-Urban,Hypertension,25.6,142,No,6,32838.07,No
+P01173,2023-10-14,1,Female,Rural,Dengue,21.7,99,No,1,8158.65,No
+P01100,2023-11-14,63,Female,Rural,Hypertension,33.2,162,No,3,16536.69,No
+P00330,2024-02-10,1,Male,Urban,Gastroenteritis,23.9,86,No,1,4985.3,No
+P00733,2024-11-04,30,Female,Urban,Dengue,21.6,98,No,7,25589.79,No
+P00173,2024-07-18,71,Female,Rural,Hypertension,25.0,163,No,4,25333.31,Yes
+P00709,2023-12-14,5,Female,  urban ,Dengue,19.1,89,No,3,24817.84,No
+P01111,2024-04-07,63,Male,Rural,Kidney Disease,30.1,136,No,5,67375.97,No
+P00489,2024-07-13,26,Female,  urban ,Dengue,23.4,94,No,4,26496.12,No
+P01154,2024-10-26,45,Male,Rural,Kidney Disease,22.7,104,No,7,84774.7,No
+P00368,19/08/2023,22,Male,Semi-Urban,Dengue,26.0,110,No,3,18044.62,No
+P00580,2023-03-16,62,Female,Semi-Urban,Kidney Disease,25.4,127,No,3,42587.87,Yes
+P00016,2024-07-28,28,Female,Rural,Dengue,19.3,99,No,1,8289.9,No
+P00637,2023-06-22,66,Female,Rural,Type 2 Diabetes,30.1,107,No,5,24043.49,No
+P00230,2023-05-10,61,Female,Urban,Type 2 Diabetes,21.2,134,No,4,20188.32,No
+P00375,2024-10-09,36,Female,Urban,Fracture / Injury,18.5,117,No,4,47491.81,No
+P00614,2023-10-09,61,Female,Semi-Urban,Hypertension,29.8,159,No,3,16520.05,No
+P00355,2024-12-09,70,Female,Semi-Urban,Hypertension,27.9,156,No,4,25531.43,No
+P00485,2023-12-05,32,Male,Urban,Respiratory Infection,24.1,103,No,4,22873.87,No
+P00134,2024-02-13,70,Male,Semi-Urban,Heart Disease,27.7,130,No,9,110566.27,No
+P00681,2024-06-12,56,Female,Semi-Urban,Heart Disease,27.1,144,No,-2,112147.9,No
+P01071,2024-05-08,,Male,Semi-Urban,Gastroenteritis,27.6,114,No,4,13506.4,No
+P00139,2023-09-12,16,Male,Rural,Gastroenteritis,20.0,91,No,2,8311.04,No
+P00383,2024-11-23,59,Female,Semi-Urban,Heart Disease,,142,No,8,106146.77,No
+P00395,2024-06-10,55,Female,Urban,Hypertension,36.6,146,No,5,22891.39,No
+P00182,2023-04-22,66,Male,  rural ,Hypertension,26.4,151,No,5,23164.43,No
+P00774,2024-06-08,34,Female,Rural,Gastroenteritis,19.0,102,No,4,15318.42,Yes
+P00053,2023-09-24,44,Female,Semi-Urban,Type 2 Diabetes,32.3,130,No,4,20290.03,No
+P00832,2023-06-26,23,M,Urban,Dengue,26.7,118,No,1,9797.11,No
+P00615,2024-05-16,45,Male,Semi-Urban,KIDNEY DISEASE,24.0,95,No,7,93588.86,No
+P00498,2023-10-01,67,Male,Urban,Kidney Disease,,116,No,5,52347.43,Yes
+P00623,2023-05-01,51,Male,Urban,Hypertension,28.5,140,Yes,2,10617.57,No
+P00110,2024-05-30,39,Male,Urban,Respiratory Infection,25.5,101,Yes,6,28533.65,No
+P00297,13/09/2024,12,Female,Urban,Fracture / Injury,25.7,92,No,1,23678.16,No
+P00822,2024-05-01,50,Female,Urban,Respiratory Infection,21.3,119,Yes,5,18877.51,No
+P00384,2023-06-26,50,Female,Semi-Urban,Type 2 Diabetes,35.1,126,unknown,5,28443.56,No
+P00699,2023-02-06,37,Male,Urban,Respiratory Infection,24.9,118,No,4,19230.89,No
+P00014,2024-07-10,41,Male,  urban ,Fracture / Injury,26.6,115,No,2,28518.65,No
+P00719,2023-06-22,57,Male,Rural,Hypertension,18.1,134,No,3,15308.26,No
+P00206,2023-07-14,14,Female,Semi-Urban,Respiratory Infection,26.3,112,No,3,16420.08,No
+P00640,2024-11-24,58,M,  semi-urban ,Kidney Disease,19.1,116,Yes,7,63983.84,No
+P00776,2024-11-26,23,Male,Urban,Dengue,15.7,113,Yes,2,11322.96,No
+P00454,2023-01-19,75,Male,Semi-Urban,Respiratory Infection,23.0,125,No,7,33643.37,No
+P00187,2023-05-02,65,Other,Rural,Kidney Disease,28.6,136,No,8,93976.56,No
+P00145,2024-12-26,63,Female,Urban,Heart Disease,23.8,151,No,5,77544.67,Yes
+P01164,2024-01-24,15,Female,Urban,Gastroenteritis,25.8,102,No,2,8826.29,No
+P00908,2023-05-07,44,Female,Rural,Hypertension,25.2,140,No,5,22549.11,No
+P00245,2024-04-04,44,Male,Rural,Hypertension,24.2,145,Yes,2,11606.93,No
+P00737,2024-06-18,64,Male,Semi-Urban,Respiratory Infection,23.4,103,No,3,13377.35,Yes
+P00818,2023-03-19,51,Male,Semi-Urban,Hypertension,25.9,152,No,4,17684.37,Yes
+P00284,2023-12-25,17,Female,Semi-Urban,Respiratory Infection,23.6,,No,3,14734.21,No
+P01169,2024-12-30,63,Male,Semi-Urban,Hypertension,31.6,160,No,4,16346.23,No
+P00989,2023-06-30,33,Male,Semi-Urban,Fracture / Injury,,91,No,6,66861.48,No
+P00891,2023-03-15,55,F,Urban,Hypertension,33.7,152,No,4,25133.37,No
+P00382,15/11/2024,30,female,  semi-urban ,Dengue,24.8,114,No,6,31788.97,No
+P00715,2024-11-03,58,Female,Urban,Kidney Disease,33.8,118,No,13,142066.07,Yes
+P00535,2024-02-27,49,Male,Semi-Urban,Hypertension,27.3,133,No,2,10959.6,No
+P00298,2023-11-17,21,Male,Urban,Hypertension,21.8,124,No,5,25094.57,No
+P01024,2024-09-07,66,Female,Semi-Urban,Gastroenteritis,24.9,122,No,7,21591.14,No
+P00600,2024-04-14,56,Female,Semi-Urban,Respiratory Infection,30.4,117,No,4,20011.39,No
+P00654,2024-08-11,29,Male,Rural,Dengue,26.6,108,unknown,6,24261.39,No
+P00017,2024-01-11,2,Male,,Dengue,27.1,102,No,1,8809.48,No
+P00241,2023-04-13,33,Male,Urban,Respiratory Infection,24.7,109,No,3,15384.12,No
+P00338,2023-08-20,55,Female,Urban,Hypertension,23.5,128,No,6,25995.49,Yes
+P00063,26/09/2023,39,Male,Semi-Urban,Dengue,22.9,101,Yes,2,14506.54,No
+P00922,23/02/2024,45,Female,Semi-Urban,Type 2 Diabetes,24.0,113,Yes,2,12239.65,Yes
+P01182,2024-11-08,93,Male,Urban,Heart Disease,24.5,153,Yes,13,164339.13,No
+P00039,2023-07-22,62,Male,Urban,Respiratory Infection,20.3,124,No,7,29130.23,No
+P00257,2024-05-10,23,Female,Urban,Gastroenteritis,27.0,103,No,1,5808.43,No
+P00824,20/04/2024,34,Male,Urban,Dengue,24.6,112,No,1,10011.74,No
+P00837,2024-08-13,25,Male,Rural,Gastroenteritis,22.6,97,Yes,2,13186.94,No
+P00971,2023-08-07,63,Male,Rural,Kidney Disease,29.1,138,No,9,90641.48,Yes
+P00508,2023-07-01,62,Female,Urban,,30.0,139,Yes,3,14967.48,No
+P00289,2024-02-01,51,female,Urban,Type 2 Diabetes,26.1,126,No,5,37415.94,No
+P00842,2024-04-24,37,Male,Semi-Urban,Hypertension,29.0,145,No,2,13876.5,No
+P01140,2024-01-30,,Male,Rural,Dengue,,103,Yes,3,17421.6,No
+P00536,2023-04-23,69,MALE,Urban,Hypertension,29.5,147,No,3,16726.99,No
+P00165,2023-11-02,74,Male,Semi-Urban,Heart Disease,24.8,138,No,12,127920.25,Yes
+P01003,2024-02-13,6,Male,Urban,Respiratory Infection,24.4,80,No,2,11661.03,No
+P00881,2023-03-04,27,Female,,Dengue,27.2,107,No,5,26525.91,No
+P00917,2024-02-01,57,Female,Urban,,35.2,152,No,8,34013.73,No
+P00179,2024-10-20,11,Female,Semi-Urban,Fracture / Injury,24.0,108,No,3,47868.19,No
+P00924,2023-04-17,50,Female,Urban,Hypertension,17.8,120,No,5,18763.43,No
+P00961,2023-04-23,58,Male,Urban,Hypertension,33.5,132,No,5,22748.76,No
+P00198,2023-03-28,63,Male,Urban,Type 2 Diabetes,22.4,127,No,5,21875.29,Yes
+P00629,2024-01-05,40,Male,Urban,Heart Disease,23.2,127,No,7,74283.85,No
+P00227,2024-08-14,64,Male,Semi-Urban,Heart Disease,21.9,138,No,18,228506.7,No
+P00138,2023-01-23,59,Female,Rural,Respiratory Infection,20.7,123,No,3,14750.81,No
+P00539,2024-01-30,40,Male,Semi-Urban,Heart Disease,27.4,133,No,6,58244.98,No
+P00461,2024-06-12,39,Male,Urban,Kidney Disease,22.8,105,No,9,89276.25,No
+P00613,2024-07-27,78,Female,Urban,Heart Disease,34.3,155,No,7,97250.19,Yes
+P00896,2024-03-23,86,Male,Semi-Urban,Heart Disease,23.0,149,No,4,69807.25,No
+P01090,2023-04-14,9,Male,Semi-Urban,Gastroenteritis,21.3,98,No,3,12079.2,No
+P00873,2023-03-25,62,Male,Semi-Urban,Type 2 Diabetes,27.9,116,No,8,40618.87,No
+P00146,2024-09-15,74,Male,Urban,Heart Disease,26.0,145,No,9,101023.99,No
+P00247,2024-07-07,38,Male,Urban,Hypertension,21.8,117,Yes,4,14299.05,No
+P00806,2024-07-25,57,Male,Urban,Heart Disease,18.1,136,No,5,67843.62,No
+P01113,2023-05-21,,Male,Semi-Urban,Kidney Disease,35.2,136,No,12,140633.44,Yes
+P00494,2024-03-16,55,Female,Semi-Urban,Hypertension,30.3,148,No,3,16836.87,No
+P00794,2024-08-26,71,Female,Urban,Hypertension,21.0,,No,5,20616.9,No
+P00984,2024-04-18,8,Female,Rural,Gastroenteritis,25.7,104,No,1,5681.56,No
+P00160,2024-07-27,,Male,Urban,Dengue,19.3,102,Yes,2,14382.39,No
+P01068,2024-04-13,11,Female,Urban,Gastroenteritis,,89,No,1,5936.9,No
+P00829,2024-09-23,33,Female,Semi-Urban,Respiratory Infection,22.4,94,No,8,45190.02,No
+P01002,2024-06-22,58,Male,Urban,Heart Disease,24.8,130,No,4,75256.38,No
+P00253,2023-05-18,55,Male,Urban,Respiratory Infection,19.0,107,No,4,16929.6,No
+P00744,2023-07-17,46,MALE,Semi-Urban,Type 2 Diabetes,26.9,124,Yes,7,24806.6,No
+P00844,2023-01-27,42,Male,  urban ,Respiratory Infection,19.4,111,No,4,18608.22,No
+P00844,2023-01-27,42,Male,  urban ,Respiratory Infection,19.4,111,No,4,18608.22,No
+P00725,2024-07-28,53,Male,Urban,Type 2 Diabetes,26.5,118,No,10,50753.86,Yes
+P01136,2023-02-12,32,Male,Rural,Respiratory Infection,27.4,106,No,4,20297.91,No
+P00161,2024-12-29,18,Male,Rural,Respiratory Infection,18.7,84,Yes,4,16837.52,No
+P00702,2024-03-26,62,Female,Urban,Kidney Disease,27.8,122,No,7,56645.15,No
+P00713,15/06/2024,77,F,Urban,Respiratory Infection,30.6,133,No,3,15490.83,No
+P00013,2024-06-21,,F,Rural,TYPE 2 DIABETES,30.6,145,Yes,9,35884.69,No
+P00389,not recorded,,male,Semi-Urban,Dengue,14.0,109,No,2,18693.26,No
+P00724,2023-03-29,28,Male,Urban,Gastroenteritis,20.4,103,No,2,10180.88,No
+P00397,2023-02-02,40,Female,Rural,Hypertension,25.9,143,No,5,21909.16,No
+P00970,2023-01-27,63,Male,Rural,RESPIRATORY INFECTION,26.4,125,No,5,18419.9,No
+P00062,2024-06-28,64,Female,Urban,Kidney Disease,33.6,117,No,10,125857.56,No
+P00520,2024-03-10,1,Male,Urban,Dengue,20.4,89,No,1,7590.45,No
+P00353,2023-08-07,55,Male,  urban ,Dengue,28.1,123,No,4,28693.26,Yes
+P00242,2024-03-02,66,female,Urban,Heart Disease,24.1,127,No,6,119148.84,Yes
+P00797,08/12/2024,69,Male,Urban,Hypertension,25.7,139,No,5,22385.24,No
+P00929,2023-11-02,1,Male,Urban,Dengue,25.3,81,No,1,9956.34,No
+P00601,2024-03-26,58,Female,Urban,Respiratory Infection,28.2,121,No,5,19186.81,No
