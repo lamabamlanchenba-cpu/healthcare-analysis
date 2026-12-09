@@ -1,0 +1,76 @@
+HEALTHCARE AND PUBLIC HEALTH DATA ANALYSIS - SUMMARY REPORT
+============================================================
+Records before cleaning : 1225
+Records after cleaning  : 1185
+Duplicates removed      : 25
+Invalid dates removed   : 15
+Impossible values reset : {'age': 8, 'bmi': 6, 'systolic_bp': 0, 'length_of_stay': 5, 'treatment_cost': 0}
+Missing values filled   : {'age': 54, 'bmi': 41, 'systolic_bp': 36, 'length_of_stay': 5, 'treatment_cost': 10, 'region': 24, 'diagnosis': 24, 'smoker': 36}
+
+Summary statistics:
+                    mean    median       std      min       max
+age                43.83     46.00     19.83     1.00      95.0
+bmi                24.81     24.70      4.06    14.00      36.8
+systolic_bp       117.12    116.00     18.78    80.00     176.0
+length_of_stay      4.61      4.00      2.80     1.00      18.0
+treatment_cost  36226.09  22665.53  33712.33  4878.41  228506.7
+
+Diagnosis distribution:
+                       count  percent
+diagnosis                            
+Hypertension             188    15.86
+Respiratory Infection    181    15.27
+Dengue                   175    14.77
+Type 2 Diabetes          154    13.00
+Gastroenteritis          126    10.63
+Kidney Disease           121    10.21
+Fracture / Injury        108     9.11
+Heart Disease            108     9.11
+Unknown                   24     2.03
+
+Gender distribution:
+        count  percent
+gender                
+Female    584    49.28
+Male      577    48.69
+Other      24     2.03
+
+Region distribution:
+            count  percent
+region                    
+Urban         643    54.26
+Semi-Urban    302    25.49
+Rural         216    18.23
+Unknown        24     2.03
+
+30-day readmission rate by diagnosis (%):
+diagnosis
+Kidney Disease           36.36
+Heart Disease            24.07
+Type 2 Diabetes          24.03
+Hypertension             17.55
+Respiratory Infection    13.26
+Fracture / Injury         2.78
+Gastroenteritis           2.38
+Dengue                    2.29
+
+Average length of stay by diagnosis (days):
+diagnosis
+Heart Disease            8.07
+Kidney Disease           8.07
+Type 2 Diabetes          5.29
+Hypertension             4.34
+Fracture / Injury        3.70
+Respiratory Infection    3.64
+Dengue                   2.94
+Gastroenteritis          2.30
+
+Key findings:
+  Most common diagnosis    : Hypertension (188 admissions)
+  Highest readmission rate : Kidney Disease (36.36%)
+  Longest average stay     : Heart Disease (8.07 days)
+  Peak month               : 2023-03 (64 admissions)
+  Overall readmission rate : 15.19%
+  Correlation stay vs cost : 0.826
+  Correlation age vs BP    : 0.751
+  Correlation BMI vs BP    : 0.393
